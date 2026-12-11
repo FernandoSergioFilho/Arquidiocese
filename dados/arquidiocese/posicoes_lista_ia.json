@@ -234,12 +234,11 @@
    "cnefe": "Comunidade Nossa Senhora Das Grancas, Rua 436 A, 355"
   },
   "senhor-bom-jesus-dos-aflitos|Nossa Senhora de Lourdes|Perequê": {
-   "lat": -27.15543,
-   "lng": -48.575876,
-   "posicao": "cnefe",
-   "fonte": "Lista do Google (modo IA): R. Nicolau Maggi, 2-162 - Sertão de Santa Luzia, Porto Belo - SC, 88210-000 · confirmada no Censo 2022: PAVILHAO IGREJA, RUA NICOLAU MAGGI 0",
-   "endereco": "R. Nicolau Maggi, 2-162 - Sertão de Santa Luzia, Porto Belo - SC, 88210-000",
-   "cnefe": "Pavilhao Igreja, Rua Nicolau Maggi"
+   "lat": -27.154614,
+   "lng": -48.576634,
+   "posicao": "rua_google",
+   "fonte": "Lista do Google (modo IA): R. Nicolau Maggi, 2-162 - Sertão de Santa Luzia, Porto Belo - SC, 88210-000 · rua confirmada no OpenStreetMap: Rua Nicolau Maggi",
+   "endereco": "R. Nicolau Maggi, 2-162 - Sertão de Santa Luzia, Porto Belo - SC, 88210-000"
   },
   "senhor-bom-jesus-dos-aflitos|Santa Catarina de Alexandria|Alto Perequê": {
    "lat": -27.169704,
@@ -286,12 +285,11 @@
    "endereco": "R. Monte Rosa - Jardim Aliança, Camboriú - SC, 88348-000"
   },
   "nossa-senhora-do-bom-sucesso|Santa Dulce dos Pobres|Jardim Europa": {
-   "lat": -27.035023,
-   "lng": -48.661937,
-   "posicao": "cnefe",
-   "fonte": "Lista do Google (modo IA): R. Jesuíno Anastácio Pereira, 1819 - Santa Regina / Jardim Europa, Camboriú - SC, 88340-000 · confirmada no Censo 2022: IGREJA, RUA JESUINO ANASTACIO PEREIRA 374",
-   "endereco": "R. Jesuíno Anastácio Pereira, 1819 - Santa Regina / Jardim Europa, Camboriú - SC, 88340-000",
-   "cnefe": "Igreja, Rua Jesuino Anastacio Pereira, 374"
+   "lat": -27.035154,
+   "lng": -48.664327,
+   "posicao": "rua_google",
+   "fonte": "Lista do Google (modo IA): R. Jesuíno Anastácio Pereira, 1819 - Santa Regina / Jardim Europa, Camboriú - SC, 88340-000 · rua confirmada no OpenStreetMap: Rua Jesuíno Anastácio Pereira",
+   "endereco": "R. Jesuíno Anastácio Pereira, 1819 - Santa Regina / Jardim Europa, Camboriú - SC, 88340-000"
   },
   "nossa-senhora-de-lourdes|Santa Luzia|Praia Brava": {
    "lat": -26.948271,

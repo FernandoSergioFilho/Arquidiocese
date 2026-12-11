@@ -1,9 +1,9 @@
-{"entradas": 511, "sem_paroquia": 7, "sem_comunidade": 64, "ambigua": 2, "ja_exata": 137, "sem_rua": 104, "rua_nao_confirmada": 152, "longe": 6, "aceita_cnefe": 27, "aceita_rua": 12}
+{"entradas": 511, "sem_paroquia": 7, "sem_comunidade": 64, "ambigua": 2, "ja_exata": 138, "sem_rua": 104, "rua_nao_confirmada": 151, "longe": 6, "aceita_cnefe": 25, "aceita_rua": 14}
 
 == Divergências com posições já exatas (só para conferir; nada mudou):
   sao-francisco-de-assis|Santa Catarina|Guarda do Cubatão | mapa (osm) x lista: 2.6 km | R. Jacob Villain Filho, s/n - Guarda do Cubatão, Palhoça - SC, 88140-000
-  sao-bonifacio|São José|Rio dos Canudos | mapa (osm) x lista: 2.1 km | Estrada Geral Rio dos Canudos - Rio dos Canudos, São Bonifácio - SC, 88485-000
   sao-sebastiao|São Francisco de Sales|Maracujá | mapa (osm) x lista: 4.2 km | Estrada Geral Maracujá - Maracujá, Anitápolis - SC, 88475-000
+  sao-joao-evangelista|São Sebastião|Limeira | mapa (osm) x lista: 11.1 km | R. Homero de Miranda Gomes, 119 - Fundos, Biguaçu - SC, 88160-000
   sao-joao-batista-2|São João Batista|Centro | mapa (osm) x lista: 25.5 km | R. Argentina Silva, 1543 - Encruzilhada, Biguaçu - SC, 88165-375
   sao-joao-batista-2|Sagrado Coração de Jesus|Arataca | mapa (osm) x lista: 18.5 km | Estr. Geral Sorocaba de Fora - Sorocaba do Sul, Biguaçu - SC, 88160-000
   antonio-carlos|Santa Maria|Santa Maria | mapa (osm) x lista: 4.1 km | R. Antônio Pedro Scherer - Santa Maria, Antônio Carlos - SC, 88180-000
@@ -13,7 +13,7 @@
   sao-sebastiao-3|Nossa Senhora de Fátima|Areias | mapa (osm) x lista: 2.2 km | R. Lauro Müller / Estrada Geral Areias - Areias, Tijucas - SC, 88200-000
   santana|Santo Inácio|Moura | mapa (osm) x lista: 3.0 km | Estrada Geral Moura - Moura, Canelinha - SC, 88230-000
   santa-catarina|Nossa Senhora do Carmo|Tomaz Coelho | mapa (cnefe) x lista: 1.5 km | R. Alberto Klabunde, s/n - Tomás Coelho, Brusque - SC, 88358-587
-  sao-judas-tadeu|Santa Luzia|Santa Luzia | mapa (osm) x lista: 2.0 km | R. Augusto Klapoth, 1355 - Santa Luzia, Brusque - SC, 88357-000
+  divino-espirito-santo|São João Batista|Rio Pequeno | mapa (osm) x lista: 3.0 km | Av. Rio Amazonas, 3349 - Rio Pequeno, Camboriú - SC, 88340-000
 
 == Detalhe:
   rua não confirmada: senhor-bom-jesus-de-nazare|Santa Luzia|Fazenda Pedra Branca | R. João Bernardino da Rosa - Fazenda Pedra Branca, Palhoça - SC
@@ -166,7 +166,7 @@ PARÓQUIA NÃO IDENTIFICADA: Paróquia São José (Município: Botuverá) (7 ent
   rua não confirmada: santo-antonio-2|São Miguel|Estaleirinho | Av. Rodesindo Pavan (Interpraias), s/n - Estaleirinho, Itapema / Balneário Camboriú - SC, 88340-500
   ACEITA (cnefe): sagrado-coracao-de-jesus-2|Nossa Senhora das Graças|Jardim Praiamar <- R. 436-A, 355 - Jardim Praiamar / Morretes, Itapema - SC, 88220-000
   sem comunidade: senhor-bom-jesus-dos-aflitos | Igreja Senhor dos Passos | Av. Gov. Celso Ramos, s/n - Centro, Porto Belo - SC, 88210-000
-  ACEITA (cnefe): senhor-bom-jesus-dos-aflitos|Nossa Senhora de Lourdes|Perequê <- R. Nicolau Maggi, 2-162 - Sertão de Santa Luzia, Porto Belo - SC, 88210-000
+  ACEITA (rua): senhor-bom-jesus-dos-aflitos|Nossa Senhora de Lourdes|Perequê <- R. Nicolau Maggi, 2-162 - Sertão de Santa Luzia, Porto Belo - SC, 88210-000
   ACEITA (cnefe): senhor-bom-jesus-dos-aflitos|Santa Catarina de Alexandria|Alto Perequê <- Av. José Neoli Cruz, 1083-1355 - Santa Catarina, Porto Belo - SC, 88210-000
   sem comunidade: senhor-bom-jesus-dos-aflitos | Capela Divino Espírito Santo | R. do CTG, s/n - Vila Nova, Porto Belo - SC, 88210-000
   ACEITA (rua): nossa-senhora-da-imaculada-conceicao-2|São João Batista|José Amândio <- R. Leão Marinho, 749 - José Amândio, Bombinhas - SC, 88215-000
@@ -179,7 +179,7 @@ PARÓQUIA NÃO IDENTIFICADA: Paróquia São José (Município: Botuverá) (7 ent
   sem comunidade: divino-espirito-santo | Comunidade São Padre Pio | R. José da Silva, 19 - Jardim Paraíso / Cedros, Camboriú - SC, 88340-000
   ACEITA (rua): senhor-bom-jesus|Santa Bárbara|Conde Vila Verde <- R. Monte Castelito - Conde Vila Verde, Camboriú - SC, 88348-000
   ACEITA (rua): senhor-bom-jesus|São João Paulo II|Jardim Aliança <- R. Monte Rosa - Jardim Aliança, Camboriú - SC, 88348-000
-  ACEITA (cnefe): nossa-senhora-do-bom-sucesso|Santa Dulce dos Pobres|Jardim Europa <- R. Jesuíno Anastácio Pereira, 1819 - Santa Regina / Jardim Europa, Camboriú - SC, 88340-000
+  ACEITA (rua): nossa-senhora-do-bom-sucesso|Santa Dulce dos Pobres|Jardim Europa <- R. Jesuíno Anastácio Pereira, 1819 - Santa Regina / Jardim Europa, Camboriú - SC, 88340-000
   sem comunidade: nossa-senhora-do-bom-sucesso | Comunidade Nossa Senhora de Guadalupe | Areias, Camboriú - SC, 88340-000
   sem comunidade: santissimo-sacramento | Igreja Imaculada Conceição (Igrejinha Velha – Histórica) | Praça Vidal Ramos (R. Hercílio Luz, 215) - Centro, Itajaí - SC, 88301-001
   sem comunidade: nossa-senhora-de-lourdes | Capela Santa Teresinha do Menino Jesus | R. Samuel Heusi Júnior, 30 - Cabeçudas, Itajaí - SC, 88306-495

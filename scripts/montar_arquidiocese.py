@@ -143,7 +143,7 @@ def main(arq_bairros, arq_municipios):
                               r"[uú]ltimos dias|congrega[cç][aã]o crist|maranata|deus [eé] amor|mundial|renascer|metodista|umbanda|"
                               r"candombl|templo|minist[eé]rio|igreja de cristo|igreja crist[aã]|pentecost|sara nossa|bola de neve|"
                               r"videira|internacional da gra[cç]a|nazareno|anglican|ortodox|kardec|budis|mesquita|sinagoga|"
-                              r"wesley|apost[oó]lica renascer|cristo vive|vida nova|lagoinha|tabernáculo|tabernaculo", re.I)
+                              r"wesley|apost[oó]lica renascer|cristo vive|vida nova|lagoinha|tabernáculo|tabernaculo|terr?[ei]+ro|fonte de vida", re.I)
     for k, v in cache.items():
         for x in v or []:
             if not isinstance(x, dict) or x.get("type") != "place_of_worship":
@@ -582,6 +582,18 @@ def main(arq_bairros, arq_municipios):
         if v and c.get("posicao") in ("localidade", "aprox", "bairro", None) and f"{par['id']}|{c['nome']}|{c['local']}" not in corr.get("posicoes", {}):
             c.update({"lat": v["lat"], "lng": v["lng"], "posicao": v["posicao"], "endereco_google": v["endereco"]})
             c.pop("nome_osm", None); c.pop("local_osm", None)
+            if v.get("cnefe"):
+                c["cnefe"] = v["cnefe"]
+    # Respostas do Gemini conferidas (scripts/ler_respostas_gemini.py): Plus Code, Censo, número/lugar ou rua no OSM
+    gemini = json.loads((D / "posicoes_gemini.json").read_text(encoding="utf-8"))["posicoes"] if (D / "posicoes_gemini.json").exists() else {}
+    for par, c in todas_igrejas:
+        k3 = f"{par['id']}|{c['nome']}|{c['local']}"
+        v = gemini.get(k3)
+        if not v or k3 in corr.get("posicoes", {}):
+            continue
+        if c.get("posicao") in ("localidade", "aprox", "bairro", None) or (c.get("posicao") == "rua_google" and v["posicao"] != "rua_google"):
+            c.update({"lat": v["lat"], "lng": v["lng"], "posicao": v["posicao"], "endereco_google": re.sub(r"(,\s*\?)+\s*$", "", v["endereco"])})
+            c.pop("nome_osm", None); c.pop("local_osm", None); c.pop("cnefe", None)
             if v.get("cnefe"):
                 c["cnefe"] = v["cnefe"]
     for par, c in todas_igrejas:

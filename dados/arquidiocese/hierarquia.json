@@ -313,9 +313,11 @@
        "local": "Morro do Vinte e Cinco",
        "ano": "2000",
        "matriz": false,
-       "lat": -27.57589,
-       "lng": -48.5355,
-       "posicao": "bairro",
+       "lat": -27.58046,
+       "lng": -48.538425,
+       "posicao": "cnefe",
+       "endereco_google": "Tv. Catharina Paulina de Oliveira, 185 - Agronômica, Florianópolis - SC, 88025-092",
+       "cnefe": "Igreja Catolica, Travessa Catharina Paulina De Oliveira",
        "municipio": "Florianópolis"
       },
       {
@@ -334,7 +336,7 @@
        "local": "Morro do Céu",
        "ano": "1959",
        "matriz": false,
-       "lat": -27.58309,
+       "lat": -27.57949,
        "lng": -48.5355,
        "posicao": "bairro",
        "municipio": "Florianópolis"
@@ -373,9 +375,10 @@
        "local": "H.G.C.R.",
        "ano": null,
        "matriz": false,
-       "lat": -27.58877,
-       "lng": -48.54888,
-       "posicao": "bairro",
+       "lat": -27.588388,
+       "lng": -48.55072,
+       "posicao": "endereco_google",
+       "endereco_google": "Rua Irmã Benwarda, 297 (Hospital Governador Celso Ramos) - Centro, Florianópolis - SC, 88015-270",
        "municipio": "Florianópolis"
       },
       {
@@ -383,9 +386,10 @@
        "local": "Asilo Irmão Joaquim",
        "ano": "1950",
        "matriz": false,
-       "posicao": "aprox",
-       "lat": -27.592761,
-       "lng": -48.547507,
+       "posicao": "endereco_google",
+       "lat": -27.593507,
+       "lng": -48.543717,
+       "endereco_google": "Av. Mauro Ramos, 901 (Asilo Irmão Joaquim) - Centro, Florianópolis - SC, 88020-301",
        "municipio": "Florianópolis"
       },
       {
@@ -404,9 +408,10 @@
        "local": "C.E.M. Jesus",
        "ano": "1999",
        "matriz": false,
-       "posicao": "aprox",
-       "lat": -27.599636,
-       "lng": -48.546544,
+       "posicao": "endereco_google",
+       "lat": -27.587915,
+       "lng": -48.552754,
+       "endereco_google": "Rua Esteves Júnior, 696 (Centro Educacional Menino Jesus) - Centro, Florianópolis - SC, 88015-130",
        "municipio": "Florianópolis"
       },
       {
@@ -414,9 +419,10 @@
        "local": "Alto da Caieira",
        "ano": "2002",
        "matriz": false,
-       "posicao": "bairro",
-       "lat": -27.60628,
-       "lng": -48.53298,
+       "posicao": "rua_google",
+       "lat": -27.595312,
+       "lng": -48.534292,
+       "endereco_google": "Servidão da Felicidade, 945 - Alto da Caieira (Saco dos Limões), Florianópolis - SC",
        "municipio": "Florianópolis"
       },
       {
@@ -424,9 +430,11 @@
        "local": "Gal.Vieira da Rosa, 610",
        "ano": "1927",
        "matriz": false,
-       "lat": -27.592709,
-       "lng": -48.542755,
-       "posicao": "bairro",
+       "lat": -27.594951,
+       "lng": -48.537825,
+       "posicao": "cnefe",
+       "endereco_google": "Rua General Vieira da Rosa, 610 - Centro, Florianópolis - SC, 88020-420",
+       "cnefe": "Igreja Catolica, Avenida General Vieira Da Rosa, 610",
        "municipio": "Florianópolis"
       },
       {
@@ -446,9 +454,11 @@
        "local": "Col. Bom Jesus/C. de Jesus",
        "ano": "1908",
        "matriz": false,
-       "lat": -27.599081,
-       "lng": -48.545094,
-       "posicao": "bairro",
+       "lat": -27.594182,
+       "lng": -48.546307,
+       "posicao": "cnefe",
+       "endereco_google": "Rua Dr. Hermann Blumenau, 102 - Centro, Florianópolis - SC, 88020-020",
+       "cnefe": "Capela Coracao De Jesus, Rua Hermann Blumenau, 102",
        "municipio": "Florianópolis"
       },
       {
@@ -456,9 +466,10 @@
        "local": "Provincialado D.P.",
        "ano": null,
        "matriz": false,
-       "posicao": "aprox",
-       "lat": -27.596938,
-       "lng": -48.553738,
+       "posicao": "rua_google",
+       "lat": -27.594165,
+       "lng": -48.545727,
+       "endereco_google": "Rua Hermann Blumenau, 102 (Província das Irmãs da Divina Providência) - Centro, Florianópolis - SC, 88020-020",
        "municipio": "Florianópolis"
       },
       {
@@ -477,9 +488,11 @@
        "local": "Largo São Sebastião",
        "ano": "1876",
        "matriz": false,
-       "lat": -27.599081,
-       "lng": -48.552666,
-       "posicao": "bairro",
+       "lat": -27.588169,
+       "lng": -48.552083,
+       "posicao": "cnefe",
+       "endereco_google": "Largo São Sebastião, 88 - Centro, Florianópolis - SC, 88015-560",
+       "cnefe": "Igreja Sao Sebastiao, Largo Sao Sebastiao, 88",
        "municipio": "Florianópolis"
       },
       {
@@ -487,9 +500,10 @@
        "local": "Hospital de Caridade",
        "ano": "1765",
        "matriz": false,
-       "lat": -27.592709,
-       "lng": -48.555005,
-       "posicao": "bairro",
+       "lat": -27.603082,
+       "lng": -48.545083,
+       "posicao": "endereco_google",
+       "endereco_google": "Rua Menino Deus, 376 (Imperial Hospital de Caridade / Capela Menino Deus) - Centro, Florianópolis - SC, 88020-210",
        "municipio": "Florianópolis"
       }
      ],
@@ -750,9 +764,11 @@
        "local": "Canto da Lagoa",
        "ano": "1988",
        "matriz": false,
-       "lat": -27.61885,
-       "lng": -48.48951,
-       "posicao": "bairro",
+       "lat": -27.616339,
+       "lng": -48.484304,
+       "posicao": "cnefe",
+       "endereco_google": "Rua Laurindo Januário da Silveira, 2523 - Canto da Lagoa (Lagoa da Conceição), Florianópolis - SC, 88062-201",
+       "cnefe": "Igreja Nossa Senhora Aparecida, Rua Laurindo Januario Da Silveira, 2523",
        "municipio": "Florianópolis"
       },
       {
@@ -853,9 +869,11 @@
        "local": "Cacupé",
        "ano": "1911",
        "matriz": false,
-       "lat": -27.53266,
-       "lng": -48.5232,
-       "posicao": "bairro",
+       "lat": -27.535663,
+       "lng": -48.526615,
+       "posicao": "cnefe",
+       "endereco_google": "Estrada Haroldo Soares Glavan, 3560 - Cacupé, Florianópolis - SC, 88050-005",
+       "cnefe": "Igreja, Estrada Haroldo Soares Glavan, 3590",
        "municipio": "Florianópolis"
       },
       {
@@ -863,9 +881,11 @@
        "local": "Recanto dos Açores",
        "ano": "2010",
        "matriz": false,
-       "lat": -27.49383,
-       "lng": -48.49517,
-       "posicao": "bairro",
+       "lat": -27.50473,
+       "lng": -48.511797,
+       "posicao": "cnefe",
+       "endereco_google": "Rua Teodoro Manoel Dias, 270 - Santo Antônio de Lisboa (Recanto dos Açores), Florianópolis - SC, 88050-540",
+       "cnefe": "Comunidade Catolica De Santa Luzia, Rua Teodoro Manoel Dias, 270",
        "municipio": "Florianópolis"
       },
       {
@@ -1116,9 +1136,10 @@
        "ano": "2001",
        "matriz": false,
        "endereco_site": "Rua Graciliano Manoel Gomes, 692 - Engenho",
-       "lat": -27.45379,
-       "lng": -48.40665,
-       "posicao": "bairro",
+       "lat": -27.457774,
+       "lng": -48.40877,
+       "posicao": "rua_google",
+       "endereco_google": "Rua Graciliano Manoel Gomes, s/n - Ingleses Norte (Capivari), Florianópolis - SC, 88058-200",
        "municipio": "Florianópolis"
       },
       {
@@ -1354,10 +1375,11 @@
        "local": "Caminho da Cruz",
        "ano": "2002",
        "matriz": false,
-       "lat": -27.562138,
-       "lng": -48.498514,
-       "posicao": "localidade",
-       "local_osm": "Servidão Caminho da Cruz (residential)",
+       "lat": -27.559531,
+       "lng": -48.498727,
+       "posicao": "cnefe",
+       "endereco_google": "Servidão Caminho da Cruz, 538 - Monte Verde, Florianópolis - SC, 88032-650",
+       "cnefe": "Capela, Servidao Caminho Da Cruz",
        "municipio": "Florianópolis"
       },
       {
@@ -1688,9 +1710,11 @@
        "local": "Centro",
        "ano": "1858",
        "matriz": false,
-       "posicao": "localidade",
-       "lat": -27.614,
-       "lng": -48.6275,
+       "posicao": "cnefe",
+       "lat": -27.623913,
+       "lng": -48.63178,
+       "endereco_google": "Rua Frederico Afonso, 4230 - Ponta de Baixo / Centro, São José - SC, 88103-245",
+       "cnefe": "Igreja Nosso Senhor Dos Passos, Rua Frederico Afonso, 4230",
        "municipio": "São José"
       },
       {
@@ -1709,9 +1733,11 @@
        "local": "Ponta de Baixo",
        "ano": "1962",
        "matriz": false,
-       "posicao": "localidade",
-       "lat": -27.6349,
-       "lng": -48.6349,
+       "posicao": "cnefe",
+       "lat": -27.639088,
+       "lng": -48.635425,
+       "endereco_google": "Rua Assis Brasil, 6202-6232 - Ponta de Baixo, São José - SC, 88104-200",
+       "cnefe": "Igreja Catolica, Rua Assis Brasil",
        "municipio": "São José"
       },
       {
@@ -1730,10 +1756,10 @@
        "local": "Centro Histórico",
        "ano": "1851",
        "matriz": false,
-       "lat": -27.618,
-       "lng": -48.6275,
-       "posicao": "localidade",
-       "local_osm": "Centro Histórico de São José (suburb)",
+       "lat": -27.6141,
+       "lng": -48.628,
+       "posicao": "rua_google",
+       "endereco_google": "Rua Bonfim, 75-135 - Centro, São José - SC, 88103-080",
        "municipio": "São José"
       }
      ],
@@ -2129,8 +2155,8 @@
        "ano": "1998",
        "matriz": false,
        "posicao": "aprox",
-       "lat": -27.526914,
-       "lng": -48.62795,
+       "lat": -27.527651,
+       "lng": -48.628302,
        "municipio": "Biguaçu"
       },
       {
@@ -2150,10 +2176,12 @@
        "local": "Jardim Janaína",
        "ano": "1983",
        "matriz": false,
-       "posicao": "aprox",
-       "lat": -27.540914,
-       "lng": -48.634624,
-       "municipio": "São José"
+       "posicao": "cnefe",
+       "lat": -27.524846,
+       "lng": -48.644469,
+       "endereco_google": "R. Dr. Tancredo Neves, 502-552 - Jardim Janaína, Biguaçu - SC, 88160-000",
+       "cnefe": "Igreja Catolica, Rua Doutor Tancredo Neves",
+       "municipio": "Biguaçu"
       },
       {
        "nome": "Senhor Bom Jesus dos Passos",
@@ -3166,10 +3194,10 @@
        "local": "Guarda do Embaú",
        "ano": "1989",
        "matriz": false,
-       "lat": -27.9021,
-       "lng": -48.5924,
-       "posicao": "localidade",
-       "local_osm": "Guarda do Embaú (suburb)",
+       "lat": -27.901,
+       "lng": -48.5937,
+       "posicao": "rua_google",
+       "endereco_google": "R. Manoel Alfredo dos Santos, s/n - Guarda do Embaú, Palhoça - SC, 88139-464",
        "municipio": "Palhoça"
       },
       {
@@ -3377,10 +3405,11 @@
        "local": "Areias",
        "ano": "2006",
        "matriz": false,
-       "lat": -27.9614,
-       "lng": -48.6729,
-       "posicao": "localidade",
-       "local_osm": "Areias (neighbourhood)",
+       "lat": -27.962556,
+       "lng": -48.669954,
+       "posicao": "cnefe",
+       "endereco_google": "Rua Antônio Amadeu Moisés, Estr. Ribeirão Grande Gamboinha (PLO-020), s/n - Areias, Paulo Lopes - SC, 88490-000",
+       "cnefe": "Igreja, Servidao Antonio Amadeu Moises",
        "municipio": "Paulo Lopes"
       },
       {
@@ -3608,7 +3637,7 @@
        "local": "Centro",
        "ano": "1896",
        "matriz": false,
-       "lat": -28.0248,
+       "lat": -28.0268,
        "lng": -48.6228,
        "posicao": "localidade",
        "local_osm": "Centro (suburb)",
@@ -3631,10 +3660,10 @@
        "local": "Costa do Macacu",
        "ano": "1969",
        "matriz": false,
-       "lat": -27.9952,
-       "lng": -48.6502,
-       "posicao": "localidade",
-       "local_osm": "Costa do Macacu (suburb)",
+       "lat": -28.0069,
+       "lng": -48.6558,
+       "posicao": "rua_google",
+       "endereco_google": "R. Adílio Inácio de Abreu, s/n - Costa do Macacu, Garopaba - SC, 88495-000",
        "municipio": "Garopaba"
       },
       {
@@ -3642,10 +3671,10 @@
        "local": "Vigia",
        "ano": "1950",
        "matriz": false,
-       "lat": -28.0197,
-       "lng": -48.6085,
-       "posicao": "localidade",
-       "local_osm": "Vigia (quarter)",
+       "lat": -28.0216,
+       "lng": -48.6131,
+       "posicao": "rua_google",
+       "endereco_google": "R. São Joaquim, s/n - Vigia, Garopaba - SC, 88495-000",
        "municipio": "Garopaba"
       },
       {
@@ -3653,9 +3682,10 @@
        "local": "Centro",
        "ano": "1830",
        "matriz": false,
-       "posicao": "localidade",
-       "lat": -28.0288,
-       "lng": -48.6228,
+       "posicao": "rua_google",
+       "lat": -28.0239,
+       "lng": -48.6137,
+       "endereco_google": "R. Nelso Ermogênio dos Santos, s/n - Centro Histórico, Garopaba - SC, 88495-000",
        "municipio": "Garopaba"
       },
       {
@@ -3728,10 +3758,10 @@
        "local": "Pinguirito",
        "ano": "1977",
        "matriz": false,
-       "lat": -28.0336,
-       "lng": -48.6257,
-       "posicao": "localidade",
-       "local_osm": "Pinguirito (suburb)",
+       "lat": -28.03,
+       "lng": -48.6248,
+       "posicao": "rua_google",
+       "endereco_google": "R. João Nicomedes Lentz, 45 - Pinguirito, Garopaba - SC, 88495-000",
        "municipio": "Garopaba"
       },
       {
@@ -3739,10 +3769,10 @@
        "local": "Macacu",
        "ano": "1957",
        "matriz": false,
-       "lat": -28.0154,
-       "lng": -48.6555,
-       "posicao": "localidade",
-       "local_osm": "Macacu (suburb)",
+       "lat": -28.015813,
+       "lng": -48.696938,
+       "posicao": "pluscode",
+       "endereco_google": "Estr. Morro do Macacu (X8M3+M6), s/n - Macacu, Garopaba - SC, 88495-000",
        "municipio": "Garopaba"
       },
       {
@@ -3905,10 +3935,10 @@
        "local": "Brejarú",
        "ano": "1981",
        "matriz": false,
-       "lat": -27.6144,
-       "lng": -48.6644,
-       "posicao": "localidade",
-       "local_osm": "Brejaru (suburb)",
+       "lat": -27.6232,
+       "lng": -48.6641,
+       "posicao": "rua_google",
+       "endereco_google": "Rua Valdemar Vieira / R. Pascoal Mazzilli, s/n - Jardim Eldorado / Brejarú, Palhoça - SC",
        "municipio": "Palhoça"
       },
       {
@@ -4005,8 +4035,8 @@
        "ano": "2013",
        "matriz": false,
        "posicao": "aprox",
-       "lat": -27.637203,
-       "lng": -48.664302,
+       "lat": -27.638677,
+       "lng": -48.665004,
        "municipio": "Palhoça"
       },
       {
@@ -4037,9 +4067,11 @@
        "local": "(Bocão) São Sebastião",
        "ano": "2012",
        "matriz": false,
-       "posicao": "aprox",
-       "lat": -27.64926,
-       "lng": -48.658788,
+       "posicao": "cnefe",
+       "lat": -27.636652,
+       "lng": -48.695732,
+       "endereco_google": "R. José Bernardino de Lima, s/n - São Sebastião, Palhoça - SC, 88139-346",
+       "cnefe": "Igreja Catolica, Rua Jose Bernardino De Lima",
        "municipio": "Palhoça"
       },
       {
@@ -4047,9 +4079,11 @@
        "local": "Fazenda Pedra Branca",
        "ano": "1982",
        "matriz": false,
-       "posicao": "aprox",
-       "lat": -27.654151,
-       "lng": -48.67238,
+       "posicao": "cnefe",
+       "lat": -27.615936,
+       "lng": -48.689978,
+       "endereco_google": "R. João Bernadino da Rosa, s/n - Fazenda Pedra Branca, Palhoça - SC",
+       "cnefe": "Igreja, Rua Joao Bernadino Da Rosa",
        "municipio": "Palhoça"
       },
       {
@@ -4082,8 +4116,8 @@
        "ano": "2019",
        "matriz": false,
        "posicao": "aprox",
-       "lat": -27.642094,
-       "lng": -48.677894,
+       "lat": -27.652677,
+       "lng": -48.671678,
        "municipio": "Palhoça"
       },
       {
@@ -4169,8 +4203,8 @@
        "ano": "1920",
        "matriz": false,
        "posicao": "aprox",
-       "lat": -27.572826,
-       "lng": -48.978338,
+       "lat": -27.574299,
+       "lng": -48.979041,
        "municipio": "Angelina"
       },
       {
@@ -4179,8 +4213,8 @@
        "ano": "1946",
        "matriz": false,
        "posicao": "aprox",
-       "lat": -27.58038,
-       "lng": -48.970838,
+       "lat": -27.584367,
+       "lng": -48.972199,
        "municipio": "Angelina"
       },
       {
@@ -4199,10 +4233,11 @@
        "local": "Invernadinha",
        "ano": "1962",
        "matriz": false,
-       "posicao": "aprox",
-       "lat": -27.590291,
-       "lng": -48.972821,
-       "municipio": "Angelina"
+       "posicao": "pluscode",
+       "lat": -27.713438,
+       "lng": -49.104938,
+       "endereco_google": "7VPW+J2 - Taquaras (Invernadinha), Rancho Queimado - SC, 88470-000",
+       "municipio": "Rancho Queimado"
       },
       {
        "nome": "Nossa Senhora dos Anjos",
@@ -4210,8 +4245,8 @@
        "ano": "1977",
        "matriz": false,
        "posicao": "aprox",
-       "lat": -27.595096,
-       "lng": -48.982793,
+       "lat": -27.59325,
+       "lng": -48.980879,
        "municipio": "Angelina"
       },
       {
@@ -4231,8 +4266,8 @@
        "ano": "1980",
        "matriz": false,
        "posicao": "aprox",
-       "lat": -27.591176,
-       "lng": -48.993246,
+       "lat": -27.588673,
+       "lng": -48.993086,
        "municipio": "Angelina"
       },
       {
@@ -4252,8 +4287,8 @@
        "ano": "1945",
        "matriz": false,
        "posicao": "aprox",
-       "lat": -27.581483,
-       "lng": -48.996308,
+       "lat": -27.57696,
+       "lng": -48.99195,
        "municipio": "Angelina"
       },
       {
@@ -4272,10 +4307,12 @@
        "local": "Taquaras",
        "ano": "1868",
        "matriz": false,
-       "posicao": "aprox",
-       "lat": -27.573317,
-       "lng": -48.989673,
-       "municipio": "Angelina"
+       "posicao": "cnefe",
+       "lat": -27.641075,
+       "lng": -49.107235,
+       "endereco_google": "Rua Paulo Sell / Estr. p/ Florianópolis, s/n - Taquaras, Rancho Queimado - SC, 88470-000",
+       "cnefe": "Igreja Catolica, Rua Vereador Paulo Sell",
+       "municipio": "Rancho Queimado"
       },
       {
        "nome": "São Francisco de Assis",
@@ -6395,11 +6432,10 @@
        "local": "Perequê",
        "ano": "1976",
        "matriz": false,
-       "lat": -27.15543,
-       "lng": -48.575876,
-       "posicao": "cnefe",
+       "lat": -27.1546,
+       "lng": -48.5766,
+       "posicao": "rua_google",
        "endereco_google": "R. Nicolau Maggi, 2-162 - Sertão de Santa Luzia, Porto Belo - SC, 88210-000",
-       "cnefe": "Pavilhao Igreja, Rua Nicolau Maggi",
        "municipio": "Porto Belo"
       },
       {
@@ -6768,11 +6804,10 @@
        "local": "Jardim Europa",
        "ano": "2020",
        "matriz": false,
-       "lat": -27.035023,
-       "lng": -48.661937,
-       "posicao": "cnefe",
+       "lat": -27.0352,
+       "lng": -48.6643,
+       "posicao": "rua_google",
        "endereco_google": "R. Jesuíno Anastácio Pereira, 1819 - Santa Regina / Jardim Europa, Camboriú - SC, 88340-000",
-       "cnefe": "Igreja, Rua Jesuino Anastacio Pereira, 374",
        "municipio": "Camboriú"
       },
       {

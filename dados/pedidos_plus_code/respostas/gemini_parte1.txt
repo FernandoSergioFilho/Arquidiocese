@@ -1,0 +1,43 @@
+FCS01 | Rua Divino Espírito Santo, 41 - Cachoeira do Rio Tavares, Florianópolis - SC, 88048-090 | ? | ? | Facebook (Igreja do Senhor Bom Jesus - Comunidade Cachoeira do Rio Tavares) / boaviagem.org.br
+FCS02 | Rod. Baldicero Filomeno, 5847 - Ribeirão da Ilha (Barro Vermelho), Florianópolis - SC, 88064-002 | ? | ? | ficha do Google Maps (Igreja Nossa Senhora do Barro Vermelho)
+FCS03 | Rod. Baldicero Filomeno, 18309 - Caieira da Barra do Sul, Florianópolis - SC, 88064-000 | ? | ? | ficha do Google Maps (Capela São João Batista)
+FCS04 | Tv. Catharina Paulina de Oliveira, 185 - Agronômica, Florianópolis - SC, 88025-092 | ? | ? | ficha do Google Maps
+FCS05 | NÃO ENCONTRADA
+FCS06 | Rua Irmã Benwarda, 297 (Hospital Governador Celso Ramos) - Centro, Florianópolis - SC, 88015-270 | ? | ? | ficha do Google Maps (Hospital Governador Celso Ramos)
+FCS07 | Av. Mauro Ramos, 901 (Asilo Irmão Joaquim) - Centro, Florianópolis - SC, 88020-301 | ? | ? | ficha do Google Maps (Asilo Irmão Joaquim)
+FCS08 | Rua Esteves Júnior, 696 (Centro Educacional Menino Jesus) - Centro, Florianópolis - SC, 88015-130 | ? | ? | ficha do Google Maps (Centro Educacional Menino Jesus)
+FCS09 | Servidão da Felicidade, 945 - Alto da Caieira (Saco dos Limões), Florianópolis - SC, ? | ? | ? | Facebook (Alto do Caieira - Comunidade)
+FCS10 | Rua General Vieira da Rosa, 610 - Centro, Florianópolis - SC, 88020-420 | ? | ? | ficha do Google Maps
+FCS11 | Rua Dr. Hermann Blumenau, 102 - Centro, Florianópolis - SC, 88020-020 | ? | ? | orgaopedia.com.br
+FCS12 | Rua Hermann Blumenau, 102 (Província das Irmãs da Divina Providência) - Centro, Florianópolis - SC, 88020-020 | ? | ? | ficha do Google Maps
+FCS13 | Largo São Sebastião, 88 - Centro, Florianópolis - SC, 88015-560 | ? | ? | ficha do Google Maps
+FCS14 | Rua Menino Deus, 376 (Imperial Hospital de Caridade / Capela Menino Deus) - Centro, Florianópolis - SC, 88020-210 | ? | ? | ficha do Google Maps
+FCS15 | Rod. Francisco Thomaz dos Santos (SC-406), 765 - Morro das Pedras, Florianópolis - SC, 88066-000 | ? | ? | ficha do Google Maps
+FCS16 | NÃO ENCONTRADA
+FCS17 | NÃO ENCONTRADA
+FNO01 | Rua Laurindo Januário da Silveira, 2523 - Canto da Lagoa (Lagoa da Conceição), Florianópolis - SC, 88062-201 | ? | ? | ficha do Google Maps / paroquiadalagoa.com.br
+FNO02 | Servidão Beco dos Surfistas, s/n - Retiro da Lagoa (Lagoa da Conceição), Florianópolis - SC, 88062-620 | ? | ? | ficha do Google Maps
+FNO03 | Caminho da Costa da Lagoa (Ponto 16), s/n - Costa da Lagoa, Florianópolis - SC, ? | ? | ? | fredleenaestrada.com.br / Tripadvisor
+FNO04 | Rodovia Jornalista Manoel de Menezes, 2730 - Fortaleza da Lagoa (Barra da Lagoa), Florianópolis - SC, ? | ? | ? | portaldefloripa.com.br
+FNO05 | Estrada Haroldo Soares Glavan, 3560 - Cacupé, Florianópolis - SC, 88050-005 | ? | ? | ficha do Google Maps
+FNO06 | Rua Teodoro Manoel Dias, 270 - Santo Antônio de Lisboa (Recanto dos Açores), Florianópolis - SC, 88050-540 | ? | ? | ficha do Google Maps (Comunidade Católica Santa Luzia)
+FNO07 | NÃO ENCONTRADA
+FNO08 | Estrada Isidoro Dutra, s/n - Sambaqui (Barra do Sambaqui), Florianópolis - SC, 88051-011 | ? | ? | ficha do Google Maps
+FNO09 | Rua do Lamim, 2748 - Canasvieiras, Florianópolis - SC, 88054-610 | ? | ? | ficha do Google Maps
+FNO10 | Estrada Cristóvão Machado de Campos, 2374-2514 - Vargem Grande, Florianópolis - SC, 88052-600 | ? | ? | ficha do Google Maps
+FNO11 | Rua Graciliano Manoel Gomes, s/n - Ingleses Norte (Capivari), Florianópolis - SC, 88058-200 | ? | ? | ficha do Google Maps (Comunidade Santos Arcanjos)
+FNO16 | Praça Santos Dumont, 94 - Trindade, Florianópolis - SC, 88036-680 | ? | ? | ficha do Google Maps (Igreja da Santíssima Trindade)
+FNO12 | NÃO ENCONTRADA
+FNO13 | NÃO ENCONTRADA
+FNO14 | NÃO ENCONTRADA
+FNO15 | Servidão Caminho da Cruz, 538 - Monte Verde, Florianópolis - SC, 88032-650 | ? | ? | ficha do Google Maps
+FCO01 | Rua Pref. Gasparino Dutra, 249 - Jardim Atlântico, Florianópolis - SC, 88095-665 | ? | ? | ficha do Google Maps
+SJO01 | Rua Frederico Afonso, 4230 - Ponta de Baixo / Centro, São José - SC, 88103-245 | ? | ? | ficha do Google Maps (Igreja Irmandade dos Passos)
+SJO02 | Rua Assis Brasil, 6202-6232 - Ponta de Baixo, São José - SC, 88104-200 | ? | ? | ficha do Google Maps (Igreja Pax - Nossa Senhora dos Navegantes)
+SJO03 | Rua Bonfim, 75-135 - Centro, São José - SC, 88103-080 | ? | ? | ficha do Google Maps (Igreja Nosso Senhor Do Bonfim)
+SJO04 | NÃO ENCONTRADA
+SJO05 | NÃO ENCONTRADA
+SJO06 | ?, s/n - Vila Formosa, São José - SC, ? | ? | ? | ficha do Google Maps (Capela Santa Teresinha do Menino Jesus e da Santa Face)
+SJO07 | Av. Engelberto Koerich, 333 (Instituto de Psiquiatria de Santa Catarina) - Colônia Santana, São José - SC, 88123-300 | ? | ? | ficha do Google Maps (Instituto de Psiquiatria de Santa Catarina)
+SJO08 | NÃO ENCONTRADA
+SJO09 | ?, s/n - Forquilhas, São José - SC, ? | ? | ? | ficha do Google Maps (Capela São João Batista)

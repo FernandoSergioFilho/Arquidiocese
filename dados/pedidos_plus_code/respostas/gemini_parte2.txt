@@ -1,0 +1,96 @@
+SJB01 | R. Francelina Domingos de Jesus, 1505/1607 - Roçado, São José - SC, 88108-190 | ? | ? | ficha do Google Maps (Igreja Nossa Senhora Aparecida)
+SJB06 | R. Edmundo Otacílio, s/n - Serraria, São José - SC, 88115-220 | ? | ? | ficha do Google Maps (Paróquia/Capela Nossa Senhora Aparecida)
+SJB02 | R. Edilar Angelo Valler, 1813-1871 - Bom Viver, Biguaçu - SC, 88160-000 | ? | ? | ficha do Google Maps (Capela Senhora Rainha da Paz)
+SJB03 | R. Dr. Tancredo Neves, 502-552 - Jardim Janaína, Biguaçu - SC, 88160-000 | ? | ? | ficha do Google Maps (Igreja Católica Santa Terezinha e São José)
+SJB07 | R. João Izídio de Souza, 1122 - Serraria, São José - SC, 88115-660 | ? | ? | endereço confirmado na lista (sem número exato adicional na ficha)
+SJB04 | NÃO ENCONTRADA
+SJB05 | R. Duzentos e Cinqüenta e Cinco, 91 - Areias, São José - SC, ? | ? | ? | ficha do Google Maps (Capela São Miguel e Santa Rita de Cássia)
+BIG19 | R. Antônio Pedro Scherer, s/n - Santa Maria, Antônio Carlos - SC, 88180-000 | ? | ? | ficha do Google Maps (Capela Santa Maria)
+BIG20 | R. Nicolau Moura de Carvalho, 441-575 - Guaporanga / Areias de Baixo, Governador Celso Ramos - SC, 88190-000 | ? | ? | ficha do Google Maps (Igreja Nossa Senhora Aparecida)
+BIG21 | Av. Bela Vista, 1351 - Palmas, Governador Celso Ramos - SC, 88190-000 | ? | ? | ficha do Google Maps (Capela São Pedro)
+BIG01 | NÃO ENCONTRADA
+BIG02 | Av. Bela Vista, 2978-3320 - Caieira, Governador Celso Ramos - SC, 88190-000 | ? | ? | ficha do Google Maps (Igreja Sant'Ana)
+BIG03 | NÃO ENCONTRADA
+BIG22 | R. São Francisco, s/n - Ganchos de Fora, Governador Celso Ramos - SC, 88190-000 | ? | ? | ficha do Google Maps (Capela São Francisco de Assis)
+BIG04 | NÃO ENCONTRADA
+BIG05 | NÃO ENCONTRADA
+BIG23 | NÃO ENCONTRADA
+BIG06 | NÃO ENCONTRADA
+BIG07 | NÃO ENCONTRADA
+BIG08 | NÃO ENCONTRADA
+BIG09 | NÃO ENCONTRADA
+BIG10 | NÃO ENCONTRADA
+BIG11 | NÃO ENCONTRADA
+BIG12 | NÃO ENCONTRADA
+BIG13 | NÃO ENCONTRADA
+BIG14 | NÃO ENCONTRADA
+BIG15 | NÃO ENCONTRADA
+BIG16 | NÃO ENCONTRADA
+BIG17 | NÃO ENCONTRADA
+BIG18 | NÃO ENCONTRADA
+PAL01 | R. Aderbal Ramos da Silva, s/n - Enseada da Pinheira (Morretes II), Palhoça - SC, ? | ? | ? | ficha do Google Maps (Igreja Católica Nossa Senhora Aparecida | Morretes II)
+PAL02 | NÃO ENCONTRADA
+PAL03 | R. Manoel Alfredo dos Santos, s/n - Guarda do Embaú, Palhoça - SC, 88139-464 | ? | ? | ficha do Google Maps (Igreja Católica Santa Terezinha do Menino Jesus)
+PAL04 | R. Davino José Campos, 96-254 - Praia de Fora, Palhoça - SC, ? | ? | ? | ficha do Google Maps (Igreja Católica Santo Antônio | Praia de Fora | Igreja do Navio)
+PAL05 | NÃO ENCONTRADA
+PAL06 | R. 200, s/n - Ponta do Papagaio, Palhoça - SC, 88139-000 | ? | ? | ficha do Google Maps (Igreja Católica São Francisco de Assis | Ponta do Papagaio)
+PAL07 | NÃO ENCONTRADA
+PAL08 | R. Domingos de Souza Filho, s/n - Furadinho, Palhoça - SC, ? | ? | ? | ficha do Google Maps (Igreja Católica São Judas Tadeu | Furadinho)
+PAL09 | Rua Geral Penha (Rod. Gov. Mário Covas), s/n - Penha, Paulo Lopes - SC, 88490-000 | ? | ? | ficha do Google Maps (Capela Nossa Senhora da Estrada)
+PAL10 | Rua Geral Bom Retiro, Estr. Bom Retiro / Espraiado, s/n - Bom Retiro, Paulo Lopes - SC, 88490-000 | ? | ? | ficha do Google Maps (Capela Nossa Senhora do Perpétuo Socorro)
+PAL11 | Rua Geral Freitas, Rod. Gov. Mário Covas, s/n - Freitas, Paulo Lopes - SC, 88490-000 | ? | ? | ficha do Google Maps (Capela Santa Paulina)
+PAL12 | Rua Antônio Amadeu Moisés, Estr. Ribeirão Grande Gamboinha (PLO-020), s/n - Areias, Paulo Lopes - SC, 88490-000 | ? | ? | ficha do Google Maps (Capela Santo Antônio - Areias)
+PAL13 | NÃO ENCONTRADA
+PAL14 | R. Amadeu Antônio Moisés, s/n - Sorocaba, Paulo Lopes - SC, 88490-000 | ? | ? | ficha do Google Maps (Capela São Sebastião - Sorocaba)
+PAL15 | Estrada Geral Gamboa, Estr. Paulo Lopes, s/n - Gamboa, Garopaba / Paulo Lopes - SC, 88490-000 | ? | ? | ficha do Google Maps (Igreja São Sebastião - Gamboa)
+PAL39 | R. Jacob Villain Filho, s/n - Guarda do Cubatão, Palhoça - SC, 88140-000 | ? | ? | ficha do Google Maps (Igreja Santa Catarina)
+PAL16 | R. Videiras, 65 - Barra do Aririú (Vila Nova), Palhoça - SC, 88134-220 | ? | ? | ficha do Google Maps (Igreja Santa Paulina Vila Nova)
+PAL17 | NÃO ENCONTRADA
+PAL18 | R. Adílio Inácio de Abreu, s/n - Costa do Macacu, Garopaba - SC, 88495-000 | ? | ? | ficha do Google Maps (Igreja Cristo Rei - "Igreja de Pedra")
+PAL19 | R. São Joaquim, s/n - Vigia, Garopaba - SC, 88495-000 | ? | ? | ficha do Google Maps (Gruta Nossa Senhora de Lourdes)
+PAL20 | R. Nelso Ermogênio dos Santos, s/n - Centro Histórico, Garopaba - SC, 88495-000 | ? | ? | ficha do Google Maps (Igreja São Joaquim - Centro Histórico)
+PAL21 | Rod. Abílio Manoel de Lima, 4102-4138 - Campo Duna, Imbituba - SC, 88780-000 | ? | ? | ficha do Google Maps (Capela Nossa Senhora da Glória)
+PAL22 | R. Nicolau Manoel de Abreu, s/n - Prainha, Garopaba - SC, 88495-000 | ? | ? | ficha do Google Maps (Capela Sagrado Coração de Jesus)
+PAL23 | R. João Nicomedes Lentz, 45 - Pinguirito, Garopaba - SC, 88495-000 | ? | ? | ficha do Google Maps (Igreja Senhor Bom Jesus - Comunidade Pinguirito)
+PAL24 | Estr. Morro do Macacu (X8M3+M6), s/n - Macacu, Garopaba - SC, 88495-000 | X8M3+M6 Garopaba | ? | ficha do Google Maps (Capela Senhor Bom Jesus)
+PAL25 | GRP-401, s/n - Palhocinha, Garopaba - SC, 88495-000 | ? | ? | ficha do Google Maps (Capela São Francisco)
+PAL26 | GRP-010, 3252 - Areias do Macacu, Garopaba - SC, 88495-000 | ? | ? | ficha do Google Maps (Igreja São Francisco - Areias de Macacu)
+PAL27 | NÃO ENCONTRADA
+PAL28 | NÃO ENCONTRADA
+PAL29 | NÃO ENCONTRADA
+PAL30 | NÃO ENCONTRADA
+PAL31 | NÃO ENCONTRADA
+PAL32 | Rua Valdemar Vieira / R. Pascoal Mazzilli, s/n - Jardim Eldorado / Brejarú, Palhoça - SC, ? | ? | ? | ficha do Google Maps (Capela Nossa Senhora do Rosario)
+PAL40 | Servidão Gruta Nossa Senhora Aparecida, s/n - Bela Vista, Palhoça - SC, 88132-812 | ? | ? | ficha do Google Maps (Gruta Nossa Senhora Aparecida)
+PAL33 | ?, s/n - Morro do Gato, Palhoça - SC, ? | ? | ? | ficha do Google Maps (Igreja Nossa Senhora Das Graças - Morro do Gato)
+PAL34 | R. José Bernardino de Lima, s/n - São Sebastião, Palhoça - SC, 88139-346 | ? | ? | ficha do Google Maps (Igreja Sagrado Coração de Jesus - Bocão)
+PAL35 | R. João Bernadino da Rosa, s/n - Fazenda Pedra Branca, Palhoça - SC, ? | ? | ? | ficha do Google Maps (Igreja Santa Luzia - Fazenda Pedra Branca)
+PAL36 | ?, s/n - Caminho Novo (Vale Verde), Palhoça - SC, ? | ? | ? | ficha do Google Maps (Igreja Santa Teresinha do Menino Jesus - Vale Verde)
+PAL37 | R. Trinta e Um de Julho, 498-762 - Caminho Novo, Palhoça - SC, 88132-380 | ? | ? | ficha do Google Maps (Capela de Santa Ana)
+PAL38 | NÃO ENCONTRADA
+SAM01 | Praça Nicolau Kretzer, 254 - Centro, Angelina - SC, 88460-000 | ? | ? | ficha do Google Maps (Paróquia Nossa Senhora da Imaculada Conceição)
+SAM02 | R. Nossa Sr.ª Protetora dos Nascituros, s/n - Centro, Rancho Queimado - SC, 88470-000 | ? | ? | ficha do Google Maps (Igreja Imaculado Coração de Maria)
+SAM03 | NÃO ENCONTRADA
+SAM04 | 7VPW+J2 - Taquaras (Invernadinha), Rancho Queimado - SC, 88470-000 | 7VPW+J2 Rancho Queimado | ? | ficha do Google Maps (Igreja N. S. de Fátima (Invernadinha))
+SAM05 | Estr. p/ Mato Francês - Taquaras, Rancho Queimado - SC, 88470-000 | ? | ? | ficha do Google Maps (Igreja Católica Nossa Senhora Dos Anjos)
+SAM06 | NÃO ENCONTRADA
+SAM07 | Estrada Geral Rio Fortuna / Garcia, s/n - Rio Fortuna / Garcia, Angelina - SC, 88460-000 | ? | ? | ficha do Google Maps (Capela Sant'Ana - Rio Fortuna)
+SAM08 | Rua Paulo Sell / Estr. p/ Florianópolis, s/n - Taquaras, Rancho Queimado - SC, 88470-000 | ? | ? | ficha do Google Maps (Igreja de São Bonifácio)
+SAM09 | R. Ferreira Corrêa, 499-573 - Boiteuxburgo, Major Gercino - SC, 88260-000 | ? | ? | ficha do Google Maps (Igreja Santo Floriano)
+SAM10 | NÃO ENCONTRADA
+SAM11 | NÃO ENCONTRADA
+SAM12 | NÃO ENCONTRADA
+SAM13 | NÃO ENCONTRADA
+SAM14 | NÃO ENCONTRADA
+SAM15 | NÃO ENCONTRADA
+SAM16 | NÃO ENCONTRADA
+SAM17 | NÃO ENCONTRADA
+SAM18 | NÃO ENCONTRADA
+SAM19 | NÃO ENCONTRADA
+SAM20 | NÃO ENCONTRADA
+SAM21 | NÃO ENCONTRADA
+SAM22 | NÃO ENCONTRADA
+SAM23 | NÃO ENCONTRADA
+SAM24 | NÃO ENCONTRADA
+SAM33 | NÃO ENCONTRADA
+SAM25 | NÃO ENCONTRADA

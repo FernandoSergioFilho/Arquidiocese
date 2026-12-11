@@ -26,7 +26,7 @@ NAO_CATOLICA = re.compile(r"evang|assembl|batista|adventista|universal|quadrangu
                           r"[uú]ltimos dias|congrega[cç][aã]o crist|maranata|deus [eé] amor|mundial|renascer|metodista|umbanda|"
                           r"candombl|templo|minist[eé]rio|igreja de cristo|igreja crist[aã]|pentecost|sara nossa|bola de neve|"
                           r"videira|internacional da gra[cç]a|nazareno|anglican|ortodox|kardec|budis|mesquita|sinagoga|"
-                          r"wesley|cristo vive|vida nova|lagoinha|tabern[aá]culo|reino de deus|avivamento|jeov|ieclb|betel|sinodal|maranata|getsemani|sal[aã]o (de )?festas", re.I)
+                          r"wesley|cristo vive|vida nova|lagoinha|tabern[aá]culo|reino de deus|avivamento|jeov|ieclb|betel|sinodal|maranata|getsemani|sal[aã]o (de )?festas|terr?[ei]+ro|fonte de vida", re.I)
 CIDADE_GRANDE = {"Florianópolis", "São José", "Palhoça", "Biguaçu", "Itajaí", "Balneário Camboriú", "Brusque", "Itapema", "Camboriú"}
 ABREV = {"r": "rua", "av": "avenida", "rod": "rodovia", "estr": "estrada", "est": "estrada", "serv": "servidao", "tv": "travessa",
          "trav": "travessa", "al": "alameda", "pca": "praca", "ver": "vereador", "cap": "capitao", "dr": "doutor", "pe": "padre",
@@ -64,13 +64,30 @@ GENERICO_CNEFE = {"igreja", "catolica", "comunidade", "capela", "paroquia", "cen
 def santo_confere(nome_cnefe, nome_com, outros):
     """Se o registro do Censo cita um santo/devoção, ele precisa ser o da comunidade (tolerando erros de digitação)."""
     from difflib import SequenceMatcher
-    if not re.search(r"(?i)\b(s[aã]o|santa|santo|nossa|n\.? ?s|senhor|sagrad|divino|cristo|imaculada|bom jesus)\b", nome_cnefe):
+    if not re.search(r"(?i)\b(s[aã]o|santa|santo|nossa|n\.? ?s|senhor|sagrad|divino|cristo|imaculada|bom jesus|cora[cç][aã]o|menino jesus)\b", nome_cnefe):
         return True
     ws = [w for w in norm_seq(nome_cnefe) if w not in GENERICO_CNEFE and w not in outros and w not in {"sao", "santa", "santo", "senhor"}]
     if not ws:
         return True
     alvo = [w for w in norm_seq(nome_com) if w not in {"sao", "santa", "santo", "senhor"}]
     return all(any(SequenceMatcher(None, w, a).ratio() >= 0.8 for a in alvo) for w in ws)
+
+
+def nome_bate(nome_cnefe, nome_com):
+    """O registro do Censo cita o santo/devoção da comunidade."""
+    alvo = [w for w in norm_seq(nome_com) if w not in GENERICO_CNEFE | {"sao", "santa", "santo", "senhor", "nossa", "senhora"}]
+    return any(w in alvo for w in norm_seq(nome_cnefe))
+
+
+def outro_lugar(r, c, num):
+    """Registro que não é a própria igreja: Cúria, salão, gruta, secretaria... (a não ser que cite a devoção da comunidade),
+    ou com número de casa longe do número do endereço."""
+    if re.search(r"(?i)c[uú]ria|sal[aã]o|centro social|secretaria|casa paroquial|pavilh|\bgruta\b", r["nome"]) and not nome_bate(r["nome"], c["nome"]):
+        return not (re.search(r"(?i)\bgruta\b", r["nome"]) and re.search(r"(?i)gruta", c["nome"] + " " + c["local"]))
+    n = str(r["numero"])
+    if num and num.isdigit() and n.isdigit() and int(n) > 0 and abs(int(n) - int(num)) > 60 and not nome_bate(r["nome"], c["nome"]):
+        return True
+    return False
 
 
 def elegivel(c):
@@ -89,6 +106,45 @@ def parse_endereco(end):
     elif partes:
         bairro = partes[0].split(",")[0].strip()
     return rua, num, bairro, municipio_de(end)
+
+
+def confirmar(rua, num, bairro, mun, c, cnefe):
+    """Confirma uma rua de endereço: a) Censo 2022 na mesma rua (ponto do Censo); b) rua curta no OpenStreetMap (meio da rua).
+    Devolve (ponto, como, fonte, registro_cnefe) ou (None, None, None, None)."""
+    # confirmação a) Censo 2022 na mesma rua
+    ponto, fonte, como, r0 = None, None, None, None
+    outros = set(norm_seq(rua)) | set(norm_seq(c["local"])) | set(norm_seq(bairro or ""))
+    regs = [r for r in cnefe if r["municipio"] == mun and mesma_rua(rua, r["logradouro"]) and not NAO_CATOLICA.search(r["nome"])
+            and santo_confere(r["nome"], c["nome"], outros) and not outro_lugar(r, c, num)]
+    if regs:
+        cat = [r for r in regs if re.search(r"(?i)cat[oó]lic|capela|par[oó]quia|comunidade|n\.? ?s\b|nossa|s[aã]o |santa |santo |gruta", r["nome"])]
+        melhor = cat if len(cat) == 1 else (regs if len(regs) == 1 else [])
+        if not melhor and num and num.isdigit():  # pelo número da casa, quando o Censo traz número
+            com_num = sorted((r for r in (cat or regs) if str(r["numero"]).isdigit() and int(r["numero"]) > 0), key=lambda r: abs(int(r["numero"]) - int(num)))
+            if com_num and abs(int(com_num[0]["numero"]) - int(num)) <= 60:
+                melhor = [com_num[0]]
+        if len(melhor) == 1:
+            r0 = melhor[0]
+            ponto, como = (r0["lat"], r0["lng"]), "cnefe"
+            fonte = f"confirmada no Censo 2022: {r0['nome']}, {r0['logradouro']} {r0['numero']}"
+    # confirmação b) rua no OpenStreetMap
+    if not ponto:
+        rua_q = " ".join(ABREV.get(w.lower().rstrip("."), w) if w.endswith(".") else w for w in rua.split())
+        res = nominatim({"street": rua_q, "city": mun, "state": "Santa Catarina", "country": "Brasil", "limit": 5, "addressdetails": 1}) or []
+        ok = []
+        for x in res:
+            a = x.get("address", {})
+            cidade = a.get("city") or a.get("town") or a.get("municipality") or a.get("village") or ""
+            if x.get("category") != "highway" or sem_acento(cidade) != sem_acento(mun) or not mesma_rua(rua, x.get("name") or ""):
+                continue
+            bb = [float(v) for v in x["boundingbox"]]
+            if km((bb[0], bb[2]), (bb[1], bb[3])) > 1.2:
+                continue
+            ok.append(x)
+        if len(ok) >= 1 and all(km((float(o["lat"]), float(o["lon"])), (float(ok[0]["lat"]), float(ok[0]["lon"]))) < 0.8 for o in ok):
+            ponto, como = (round(float(ok[0]["lat"]), 6), round(float(ok[0]["lon"]), 6)), "rua"
+            fonte = f"rua confirmada no OpenStreetMap: {ok[0].get('name')}"
+    return ponto, como, fonte, r0
 
 
 def main():
@@ -146,39 +202,9 @@ def main():
             mun = mun or p["municipio"]
             if not rua:
                 stats["sem_rua"] += 1; continue
-            # confirmação a) Censo 2022 na mesma rua
-            ponto, fonte, como = None, None, None
-            outros = set(norm_seq(rua)) | set(norm_seq(c["local"])) | set(norm_seq(bairro or ""))
-            regs = [r for r in cnefe if r["municipio"] == mun and mesma_rua(rua, r["logradouro"]) and not NAO_CATOLICA.search(r["nome"])
-                    and santo_confere(r["nome"], c["nome"], outros)]
-            if regs:
-                cat = [r for r in regs if re.search(r"(?i)cat[oó]lic|capela|par[oó]quia|comunidade|n\.? ?s\b|nossa|s[aã]o |santa |santo |gruta", r["nome"])]
-                melhor = cat if len(cat) == 1 else (regs if len(regs) == 1 else [])
-                if not melhor and num and num.isdigit():  # pelo número da casa, quando o Censo traz número
-                    com_num = sorted((r for r in (cat or regs) if str(r["numero"]).isdigit() and int(r["numero"]) > 0), key=lambda r: abs(int(r["numero"]) - int(num)))
-                    if com_num and abs(int(com_num[0]["numero"]) - int(num)) <= 60:
-                        melhor = [com_num[0]]
-                if len(melhor) == 1:
-                    r0 = melhor[0]
-                    ponto, como = (r0["lat"], r0["lng"]), "cnefe"
-                    fonte = f"Lista do Google (modo IA): {e['endereco']} · confirmada no Censo 2022: {r0['nome']}, {r0['logradouro']} {r0['numero']}"
-            # confirmação b) rua no OpenStreetMap
-            if not ponto:
-                rua_q = " ".join(ABREV.get(w.lower().rstrip("."), w) if w.endswith(".") else w for w in rua.split())
-                res = nominatim({"street": rua_q, "city": mun, "state": "Santa Catarina", "country": "Brasil", "limit": 5, "addressdetails": 1}) or []
-                ok = []
-                for x in res:
-                    a = x.get("address", {})
-                    cidade = a.get("city") or a.get("town") or a.get("municipality") or a.get("village") or ""
-                    if x.get("category") != "highway" or sem_acento(cidade) != sem_acento(mun) or not mesma_rua(rua, x.get("name") or ""):
-                        continue
-                    bb = [float(v) for v in x["boundingbox"]]
-                    if km((bb[0], bb[2]), (bb[1], bb[3])) > 1.2:
-                        continue
-                    ok.append(x)
-                if len(ok) >= 1 and all(km((float(o["lat"]), float(o["lon"])), (float(ok[0]["lat"]), float(ok[0]["lon"]))) < 0.8 for o in ok):
-                    ponto, como = (round(float(ok[0]["lat"]), 6), round(float(ok[0]["lon"]), 6)), "rua"
-                    fonte = f"Lista do Google (modo IA): {e['endereco']} · rua confirmada no OpenStreetMap: {ok[0].get('name')}"
+            ponto, como, fonte, r0 = confirmar(rua, num, bairro, mun, c, cnefe)
+            if ponto:
+                fonte = f"Lista do Google (modo IA): {e['endereco']} · {fonte}"
             if not ponto:
                 stats["rua_nao_confirmada"] += 1
                 if elegivel(c):

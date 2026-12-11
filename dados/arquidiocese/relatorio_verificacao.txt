@@ -260,6 +260,7 @@
 
 == 7. Distância de cada igreja até a matriz (> 15 km)
   sao-joao-evangelista           São José                            Amâncio               18.1 km (localidade)
+  nossa-senhora-da-imaculada-con Nossa Senhora de Fátima             Invernadinha          18.8 km (pluscode)
   nossa-senhora-da-imaculada-con São Francisco de Assis              Rio Novo              21.7 km (osm)
   nossa-senhora-da-imaculada-con São José Barra                      Clara                 15.1 km (cnefe)
   sagrado-coracao-de-jesus-3     Nossa Senhora de Fátima             Rio do Tigre          17.9 km (osm)
@@ -280,4 +281,4 @@
   sao-jose                       Santa Teresinha                     Vargem Grande         15.6 km (osm)
 
 == 8. Resumo das posições
-   Counter({'osm': 287, 'cnefe': 113, 'aprox': 94, 'localidade': 91, 'bairro': 26, 'rua': 19, 'endereco': 13, 'rua_google': 12})
+   Counter({'osm': 287, 'cnefe': 126, 'aprox': 86, 'localidade': 79, 'rua_google': 24, 'rua': 19, 'bairro': 15, 'endereco': 13, 'endereco_google': 4, 'pluscode': 2})

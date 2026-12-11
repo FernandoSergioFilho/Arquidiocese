@@ -1,0 +1,423 @@
+{
+ "_sobre": "A IA pode errar ou inventar. Uma posição só é aceita quando é conferida numa fonte aberta:\n  a) Plus Code do Google Maps (decodificado aqui, sem serviço externo);\n  b) a rua bate com um estabelecimento religioso do Censo 2022 (CNEFE) -> ponto do Censo;\n  c) o endereço com número, ou o nome do lugar (hospital, colégio...), é achado no OpenStreetMap na mesma rua e no mesmo município;\n  d) a rua existe no OpenStreetMap e é curta (até 1,2 km) -> meio da rua.\nDepois: o ponto fica perto da matriz (8 km nas cidades grandes, 15 km nas demais) e a até 3 km da localidade/bairro já conhecida;\ndois endereços iguais para igrejas diferentes, ou o endereço da matriz para uma capela, são recusados.\nAs comunidades marcadas \"CONFERIR\" (posição exata já no mapa) só entram no relatório; nada muda nelas.",
+ "posicoes": {
+  "lourdes|São José e Nossa Senhora de Nazaré|Morro do Vinte e Cinco": {
+   "lat": -27.58046,
+   "lng": -48.538425,
+   "posicao": "cnefe",
+   "endereco": "Tv. Catharina Paulina de Oliveira, 185 - Agronômica, Florianópolis - SC, 88025-092",
+   "fonte": "Gemini (ficha do Google Maps) · confirmada no Censo 2022: IGREJA CATOLICA, TRAVESSA CATHARINA PAULINA DE OLIVEIRA 0",
+   "codigo": "FCS04",
+   "ref": {
+    "lat": -27.57589,
+    "lng": -48.5355,
+    "posicao": "bairro"
+   },
+   "cnefe": "Igreja Catolica, Travessa Catharina Paulina De Oliveira"
+  },
+  "desterro|Capela Nossa Senhora das Graças|H.G.C.R.": {
+   "lat": -27.588388,
+   "lng": -48.55072,
+   "posicao": "endereco_google",
+   "endereco": "Rua Irmã Benwarda, 297 (Hospital Governador Celso Ramos) - Centro, Florianópolis - SC, 88015-270",
+   "fonte": "Gemini (ficha do Google Maps (Hospital Governador Celso Ramos)) · lugar achado no OpenStreetMap: Hospital Governador Celso Ramos, 297, Rua Irmã Benwarda, Centro, Sede, Florianópolis, Sant",
+   "codigo": "FCS06",
+   "ref": {
+    "lat": -27.58877,
+    "lng": -48.54888,
+    "posicao": "bairro"
+   }
+  },
+  "desterro|Capela São José|Asilo Irmão Joaquim": {
+   "lat": -27.593507,
+   "lng": -48.543717,
+   "posicao": "endereco_google",
+   "endereco": "Av. Mauro Ramos, 901 (Asilo Irmão Joaquim) - Centro, Florianópolis - SC, 88020-301",
+   "fonte": "Gemini (ficha do Google Maps (Asilo Irmão Joaquim)) · lugar achado no OpenStreetMap: Asilo Irmão Joaquim, 153, Avenida Mauro Ramos, Morro do Tico-Tico, Centro, Sede, Florianóp",
+   "codigo": "FCS07",
+   "ref": {
+    "lat": -27.592761,
+    "lng": -48.547507,
+    "posicao": "aprox"
+   }
+  },
+  "desterro|Igreja Menino Jesus de Praga|C.E.M. Jesus": {
+   "lat": -27.587915,
+   "lng": -48.552754,
+   "posicao": "endereco_google",
+   "endereco": "Rua Esteves Júnior, 696 (Centro Educacional Menino Jesus) - Centro, Florianópolis - SC, 88015-130",
+   "fonte": "Gemini (ficha do Google Maps (Centro Educacional Menino Jesus)) · número achado no OpenStreetMap: Cento Educacional Menino Jesus, 696, Rua Esteves Júnior, Centro, Sede, Florianópolis, Sant",
+   "codigo": "FCS08",
+   "ref": {
+    "lat": -27.599636,
+    "lng": -48.546544,
+    "posicao": "aprox"
+   }
+  },
+  "desterro|Igreja Nossa Senhora Aparecida|Alto da Caieira": {
+   "lat": -27.595312,
+   "lng": -48.534292,
+   "posicao": "rua_google",
+   "endereco": "Servidão da Felicidade, 945 - Alto da Caieira (Saco dos Limões), Florianópolis - SC, ?",
+   "fonte": "Gemini (Facebook (Alto do Caieira - Comunidade)) · rua confirmada no OpenStreetMap: Servidão da Felicidade",
+   "codigo": "FCS09",
+   "ref": {
+    "lat": -27.60628,
+    "lng": -48.53298,
+    "posicao": "bairro"
+   }
+  },
+  "desterro|Igreja Nossa Senhora do Monte Serrat|Gal.Vieira da Rosa, 610": {
+   "lat": -27.594951,
+   "lng": -48.537825,
+   "posicao": "cnefe",
+   "endereco": "Rua General Vieira da Rosa, 610 - Centro, Florianópolis - SC, 88020-420",
+   "fonte": "Gemini (ficha do Google Maps) · confirmada no Censo 2022: IGREJA CATOLICA, AVENIDA GENERAL VIEIRA DA ROSA 610",
+   "codigo": "FCS10",
+   "ref": {
+    "lat": -27.592709,
+    "lng": -48.542755,
+    "posicao": "bairro"
+   },
+   "cnefe": "Igreja Catolica, Avenida General Vieira Da Rosa, 610"
+  },
+  "desterro|Igreja Sagrado Coração de Jesus|Col. Bom Jesus/C. de Jesus": {
+   "lat": -27.594182,
+   "lng": -48.546307,
+   "posicao": "cnefe",
+   "endereco": "Rua Dr. Hermann Blumenau, 102 - Centro, Florianópolis - SC, 88020-020",
+   "fonte": "Gemini (orgaopedia.com.br) · confirmada no Censo 2022: CAPELA CORACAO DE JESUS, RUA HERMANN BLUMENAU 102",
+   "codigo": "FCS11",
+   "ref": {
+    "lat": -27.599081,
+    "lng": -48.545094,
+    "posicao": "bairro"
+   },
+   "cnefe": "Capela Coracao De Jesus, Rua Hermann Blumenau, 102"
+  },
+  "desterro|Igreja Santíssima Trindade|Provincialado D.P.": {
+   "lat": -27.594165,
+   "lng": -48.545727,
+   "posicao": "rua_google",
+   "endereco": "Rua Hermann Blumenau, 102 (Província das Irmãs da Divina Providência) - Centro, Florianópolis - SC, 88020-020",
+   "fonte": "Gemini (ficha do Google Maps) · rua confirmada no OpenStreetMap: Rua Hermann Blumenau",
+   "codigo": "FCS12",
+   "ref": {
+    "lat": -27.596938,
+    "lng": -48.553738,
+    "posicao": "aprox"
+   }
+  },
+  "desterro|Igreja São Sebastião|Largo São Sebastião": {
+   "lat": -27.588169,
+   "lng": -48.552083,
+   "posicao": "cnefe",
+   "endereco": "Largo São Sebastião, 88 - Centro, Florianópolis - SC, 88015-560",
+   "fonte": "Gemini (ficha do Google Maps) · confirmada no Censo 2022: IGREJA SAO SEBASTIAO, LARGO SAO SEBASTIAO 88",
+   "codigo": "FCS13",
+   "ref": {
+    "lat": -27.599081,
+    "lng": -48.552666,
+    "posicao": "bairro"
+   },
+   "cnefe": "Igreja Sao Sebastiao, Largo Sao Sebastiao, 88"
+  },
+  "desterro|Igreja do Senhor Jesus dos Passos (Irmand.)|Hospital de Caridade": {
+   "lat": -27.603082,
+   "lng": -48.545083,
+   "posicao": "endereco_google",
+   "endereco": "Rua Menino Deus, 376 (Imperial Hospital de Caridade / Capela Menino Deus) - Centro, Florianópolis - SC, 88020-210",
+   "fonte": "Gemini (ficha do Google Maps) · lugar achado no OpenStreetMap: Imperial Hospital de Caridade, 376, Rua Menino Deus, Morro do Mocotó, Centro, Sede, Floria",
+   "codigo": "FCS14",
+   "ref": {
+    "lat": -27.592709,
+    "lng": -48.555005,
+    "posicao": "bairro"
+   }
+  },
+  "lagoa|Nossa Senhora Aparecida|Canto da Lagoa": {
+   "lat": -27.616339,
+   "lng": -48.484304,
+   "posicao": "cnefe",
+   "endereco": "Rua Laurindo Januário da Silveira, 2523 - Canto da Lagoa (Lagoa da Conceição), Florianópolis - SC, 88062-201",
+   "fonte": "Gemini (ficha do Google Maps / paroquiadalagoa.com.br) · confirmada no Censo 2022: IGREJA NOSSA SENHORA APARECIDA, RUA LAURINDO JANUARIO DA SILVEIRA 2523",
+   "codigo": "FNO01",
+   "ref": {
+    "lat": -27.61885,
+    "lng": -48.48951,
+    "posicao": "bairro"
+   },
+   "cnefe": "Igreja Nossa Senhora Aparecida, Rua Laurindo Januario Da Silveira, 2523"
+  },
+  "necessidades|Santa Cruz|Cacupé": {
+   "lat": -27.535663,
+   "lng": -48.526615,
+   "posicao": "cnefe",
+   "endereco": "Estrada Haroldo Soares Glavan, 3560 - Cacupé, Florianópolis - SC, 88050-005",
+   "fonte": "Gemini (ficha do Google Maps) · confirmada no Censo 2022: IGREJA, ESTRADA HAROLDO SOARES GLAVAN 3590",
+   "codigo": "FNO05",
+   "ref": {
+    "lat": -27.53266,
+    "lng": -48.5232,
+    "posicao": "bairro"
+   },
+   "cnefe": "Igreja, Estrada Haroldo Soares Glavan, 3590"
+  },
+  "necessidades|Santa Luzia|Recanto dos Açores": {
+   "lat": -27.50473,
+   "lng": -48.511797,
+   "posicao": "cnefe",
+   "endereco": "Rua Teodoro Manoel Dias, 270 - Santo Antônio de Lisboa (Recanto dos Açores), Florianópolis - SC, 88050-540",
+   "fonte": "Gemini (ficha do Google Maps (Comunidade Católica Santa Luzia)) · confirmada no Censo 2022: COMUNIDADE CATOLICA DE SANTA LUZIA, RUA TEODORO MANOEL DIAS 270",
+   "codigo": "FNO06",
+   "ref": {
+    "lat": -27.49383,
+    "lng": -48.49517,
+    "posicao": "bairro"
+   },
+   "cnefe": "Comunidade Catolica De Santa Luzia, Rua Teodoro Manoel Dias, 270"
+  },
+  "ingleses|Santos Arcanjos|Capivari de Cima": {
+   "lat": -27.457774,
+   "lng": -48.40877,
+   "posicao": "rua_google",
+   "endereco": "Rua Graciliano Manoel Gomes, s/n - Ingleses Norte (Capivari), Florianópolis - SC, 88058-200",
+   "fonte": "Gemini (ficha do Google Maps (Comunidade Santos Arcanjos)) · rua confirmada no OpenStreetMap: Rua Graciliano Manoel Gomes",
+   "codigo": "FNO11",
+   "ref": {
+    "lat": -27.45379,
+    "lng": -48.40665,
+    "posicao": "bairro"
+   }
+  },
+  "sao-francisco-xavier|São José|Caminho da Cruz": {
+   "lat": -27.559531,
+   "lng": -48.498727,
+   "posicao": "cnefe",
+   "endereco": "Servidão Caminho da Cruz, 538 - Monte Verde, Florianópolis - SC, 88032-650",
+   "fonte": "Gemini (ficha do Google Maps) · confirmada no Censo 2022: CAPELA, SERVIDAO CAMINHO DA CRUZ 0",
+   "codigo": "FNO15",
+   "ref": {
+    "lat": -27.562138,
+    "lng": -48.498514,
+    "posicao": "localidade"
+   },
+   "cnefe": "Capela, Servidao Caminho Da Cruz"
+  },
+  "de-sao-jose|Ir. de Nosso Senhor Bom Jesus dos Passos|Centro": {
+   "lat": -27.623913,
+   "lng": -48.63178,
+   "posicao": "cnefe",
+   "endereco": "Rua Frederico Afonso, 4230 - Ponta de Baixo / Centro, São José - SC, 88103-245",
+   "fonte": "Gemini (ficha do Google Maps (Igreja Irmandade dos Passos)) · confirmada no Censo 2022: IGREJA NOSSO SENHOR DOS PASSOS, RUA FREDERICO AFONSO 4230",
+   "codigo": "SJO01",
+   "ref": {
+    "lat": -27.614,
+    "lng": -48.6275,
+    "posicao": "localidade"
+   },
+   "cnefe": "Igreja Nosso Senhor Dos Passos, Rua Frederico Afonso, 4230"
+  },
+  "de-sao-jose|Nossa Senhora dos Navegantes|Ponta de Baixo": {
+   "lat": -27.639088,
+   "lng": -48.635425,
+   "posicao": "cnefe",
+   "endereco": "Rua Assis Brasil, 6202-6232 - Ponta de Baixo, São José - SC, 88104-200",
+   "fonte": "Gemini (ficha do Google Maps (Igreja Pax - Nossa Senhora dos Navegantes)) · confirmada no Censo 2022: IGREJA CATOLICA, RUA ASSIS BRASIL 0",
+   "codigo": "SJO02",
+   "ref": {
+    "lat": -27.6349,
+    "lng": -48.6349,
+    "posicao": "localidade"
+   },
+   "cnefe": "Igreja Catolica, Rua Assis Brasil"
+  },
+  "de-sao-jose|Senhor do Bom Fim|Centro Histórico": {
+   "lat": -27.614142,
+   "lng": -48.628006,
+   "posicao": "rua_google",
+   "endereco": "Rua Bonfim, 75-135 - Centro, São José - SC, 88103-080",
+   "fonte": "Gemini (ficha do Google Maps (Igreja Nosso Senhor Do Bonfim)) · rua confirmada no OpenStreetMap: Rua Bonfim",
+   "codigo": "SJO03",
+   "ref": {
+    "lat": -27.618,
+    "lng": -48.6275,
+    "posicao": "localidade"
+   }
+  },
+  "nossa-senhora-dos-navegantes-serraria-sj|Santa Teresinha|Jardim Janaína": {
+   "lat": -27.524846,
+   "lng": -48.644469,
+   "posicao": "cnefe",
+   "endereco": "R. Dr. Tancredo Neves, 502-552 - Jardim Janaína, Biguaçu - SC, 88160-000",
+   "fonte": "Gemini (ficha do Google Maps (Igreja Católica Santa Terezinha e São José)) · confirmada no Censo 2022: IGREJA CATOLICA, RUA DOUTOR TANCREDO NEVES 0",
+   "codigo": "SJB03",
+   "ref": {
+    "lat": -27.540914,
+    "lng": -48.634624,
+    "posicao": "aprox"
+   },
+   "cnefe": "Igreja Catolica, Rua Doutor Tancredo Neves"
+  },
+  "nossa-senhora-do-rosario|Santa Teresinha do Menino Jesus|Guarda do Embaú": {
+   "lat": -27.900974,
+   "lng": -48.593748,
+   "posicao": "rua_google",
+   "endereco": "R. Manoel Alfredo dos Santos, s/n - Guarda do Embaú, Palhoça - SC, 88139-464",
+   "fonte": "Gemini (ficha do Google Maps (Igreja Católica Santa Terezinha do Menino Jesus)) · rua confirmada no OpenStreetMap: Rua Manoel Alfredo dos Santos",
+   "codigo": "PAL03",
+   "ref": {
+    "lat": -27.9021,
+    "lng": -48.5924,
+    "posicao": "localidade"
+   }
+  },
+  "sagrado-coracao-de-jesus-4|Santo Antônio|Areias": {
+   "lat": -27.962556,
+   "lng": -48.669954,
+   "posicao": "cnefe",
+   "endereco": "Rua Antônio Amadeu Moisés, Estr. Ribeirão Grande Gamboinha (PLO-020), s/n - Areias, Paulo Lopes - SC, 88490-000",
+   "fonte": "Gemini (ficha do Google Maps (Capela Santo Antônio - Areias)) · confirmada no Censo 2022: IGREJA, SERVIDAO ANTONIO AMADEU MOISES 0",
+   "codigo": "PAL12",
+   "ref": {
+    "lat": -27.9614,
+    "lng": -48.6729,
+    "posicao": "localidade"
+   },
+   "cnefe": "Igreja, Servidao Antonio Amadeu Moises"
+  },
+  "sao-joaquim|Cristo Rei|Costa do Macacu": {
+   "lat": -28.006902,
+   "lng": -48.6558,
+   "posicao": "rua_google",
+   "endereco": "R. Adílio Inácio de Abreu, s/n - Costa do Macacu, Garopaba - SC, 88495-000",
+   "fonte": "Gemini (ficha do Google Maps (Igreja Cristo Rei - \"Igreja de Pedra\")) · rua confirmada no OpenStreetMap: Rua Adílio Inácio de Abreu",
+   "codigo": "PAL18",
+   "ref": {
+    "lat": -27.9952,
+    "lng": -48.6502,
+    "posicao": "localidade"
+   }
+  },
+  "sao-joaquim|Gruta Nossa Senhora de Lourdes|Vigia": {
+   "lat": -28.0216,
+   "lng": -48.61307,
+   "posicao": "rua_google",
+   "endereco": "R. São Joaquim, s/n - Vigia, Garopaba - SC, 88495-000",
+   "fonte": "Gemini (ficha do Google Maps (Gruta Nossa Senhora de Lourdes)) · rua confirmada no OpenStreetMap: Rua São Joaquim",
+   "codigo": "PAL19",
+   "ref": {
+    "lat": -28.0197,
+    "lng": -48.6085,
+    "posicao": "localidade"
+   }
+  },
+  "sao-joaquim|Igreja Histórica São Joaquim|Centro": {
+   "lat": -28.023853,
+   "lng": -48.613746,
+   "posicao": "rua_google",
+   "endereco": "R. Nelso Ermogênio dos Santos, s/n - Centro Histórico, Garopaba - SC, 88495-000",
+   "fonte": "Gemini (ficha do Google Maps (Igreja São Joaquim - Centro Histórico)) · rua confirmada no OpenStreetMap: Rua Nelso Ermogênio dos Santos",
+   "codigo": "PAL20",
+   "ref": {
+    "lat": -28.0288,
+    "lng": -48.6228,
+    "posicao": "localidade"
+   }
+  },
+  "sao-joaquim|Senhor Bom Jesus|Pinguirito": {
+   "lat": -28.030043,
+   "lng": -48.624806,
+   "posicao": "rua_google",
+   "endereco": "R. João Nicomedes Lentz, 45 - Pinguirito, Garopaba - SC, 88495-000",
+   "fonte": "Gemini (ficha do Google Maps (Igreja Senhor Bom Jesus - Comunidade Pinguirito)) · rua confirmada no OpenStreetMap: Rua Vice-Prefeito João Nicomedes Lentz",
+   "codigo": "PAL23",
+   "ref": {
+    "lat": -28.0336,
+    "lng": -48.6257,
+    "posicao": "localidade"
+   }
+  },
+  "sao-joaquim|Senhor Bom Jesus|Macacu": {
+   "lat": -28.015813,
+   "lng": -48.696938,
+   "posicao": "pluscode",
+   "endereco": "Estr. Morro do Macacu (X8M3+M6), s/n - Macacu, Garopaba - SC, 88495-000",
+   "fonte": "Gemini (ficha do Google Maps (Capela Senhor Bom Jesus)) · Plus Code X8M3+M6 (Google Maps, via Gemini)",
+   "codigo": "PAL24",
+   "ref": {
+    "lat": -28.0154,
+    "lng": -48.6555,
+    "posicao": "localidade"
+   }
+  },
+  "sao-judas-tadeu-e-sao-joao-batista|Nossa Senhora do Rosário|Brejarú": {
+   "lat": -27.62324,
+   "lng": -48.664077,
+   "posicao": "rua_google",
+   "endereco": "Rua Valdemar Vieira / R. Pascoal Mazzilli, s/n - Jardim Eldorado / Brejarú, Palhoça - SC, ?",
+   "fonte": "Gemini (ficha do Google Maps (Capela Nossa Senhora do Rosario)) · rua confirmada no OpenStreetMap: Rua Valdemar Vieira",
+   "codigo": "PAL32",
+   "ref": {
+    "lat": -27.6144,
+    "lng": -48.6644,
+    "posicao": "localidade"
+   }
+  },
+  "senhor-bom-jesus-de-nazare|Sagrado Coração de Jesus|(Bocão) São Sebastião": {
+   "lat": -27.636652,
+   "lng": -48.695732,
+   "posicao": "cnefe",
+   "endereco": "R. José Bernardino de Lima, s/n - São Sebastião, Palhoça - SC, 88139-346",
+   "fonte": "Gemini (ficha do Google Maps (Igreja Sagrado Coração de Jesus - Bocão)) · confirmada no Censo 2022: IGREJA CATOLICA, RUA JOSE BERNARDINO DE LIMA 0",
+   "codigo": "PAL34",
+   "ref": {
+    "lat": -27.64926,
+    "lng": -48.658788,
+    "posicao": "aprox"
+   },
+   "cnefe": "Igreja Catolica, Rua Jose Bernardino De Lima"
+  },
+  "senhor-bom-jesus-de-nazare|Santa Luzia|Fazenda Pedra Branca": {
+   "lat": -27.615936,
+   "lng": -48.689978,
+   "posicao": "cnefe",
+   "endereco": "R. João Bernadino da Rosa, s/n - Fazenda Pedra Branca, Palhoça - SC, ?",
+   "fonte": "Gemini (ficha do Google Maps (Igreja Santa Luzia - Fazenda Pedra Branca)) · confirmada no Censo 2022: IGREJA, RUA JOAO BERNADINO DA ROSA 0",
+   "codigo": "PAL35",
+   "ref": {
+    "lat": -27.654151,
+    "lng": -48.67238,
+    "posicao": "aprox"
+   },
+   "cnefe": "Igreja, Rua Joao Bernadino Da Rosa"
+  },
+  "nossa-senhora-da-imaculada-conceicao|Nossa Senhora de Fátima|Invernadinha": {
+   "lat": -27.713438,
+   "lng": -49.104938,
+   "posicao": "pluscode",
+   "endereco": "7VPW+J2 - Taquaras (Invernadinha), Rancho Queimado - SC, 88470-000",
+   "fonte": "Gemini (ficha do Google Maps (Igreja N. S. de Fátima (Invernadinha))) · Plus Code 7VPW+J2 (Google Maps, via Gemini)",
+   "codigo": "SAM04",
+   "ref": {
+    "lat": -27.590291,
+    "lng": -48.972821,
+    "posicao": "aprox"
+   }
+  },
+  "nossa-senhora-da-imaculada-conceicao|São Bonifácio|Taquaras": {
+   "lat": -27.641075,
+   "lng": -49.107235,
+   "posicao": "cnefe",
+   "endereco": "Rua Paulo Sell / Estr. p/ Florianópolis, s/n - Taquaras, Rancho Queimado - SC, 88470-000",
+   "fonte": "Gemini (ficha do Google Maps (Igreja de São Bonifácio)) · confirmada no Censo 2022: IGREJA CATOLICA, RUA VEREADOR PAULO SELL 0",
+   "codigo": "SAM08",
+   "ref": {
+    "lat": -27.573317,
+    "lng": -48.989673,
+    "posicao": "aprox"
+   },
+   "cnefe": "Igreja Catolica, Rua Vereador Paulo Sell"
+  }
+ }
+}
