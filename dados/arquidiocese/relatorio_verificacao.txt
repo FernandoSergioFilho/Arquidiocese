@@ -36,6 +36,8 @@
   nossa-senhora-do-rosario-2   | Nossa Senhora do Rosário               | N. Senhora do Rosário  | Paróquia Nossa Senhora do Rosário
   nossa-senhora-do-rosario-2   | Nossa Senhora Aparecida                | Roçado                 | Igreja Nossa Senhora Aparecida
   nossa-senhora-dos-navegantes | N. Sra. dos Navegantes e São Pedro     | Serraria               | Paróquia Nossa Senhora dos Navegantes e São P
+  sagrados-coracoes            | Sagrados Corações                      | Barreiros              | Paróquia dos Sagrados Corações
+  sagrados-coracoes            | Senhor Bom Jesus                       | Potecas                | Capela Senhor Bom Jesus
   santa-cruz                   | Santa Cruz                             | Areias                 | Paróquia Santa Cruz
   santa-cruz                   | Cristo Rei                             | Real Parque            | Paróquia Cristo Rei
   antonio-carlos               | Sagrado Coração de Jesus               | Centro                 | Igreja Matriz Sagrado Coração de Jesus
@@ -50,8 +52,6 @@
   nossa-senhora-dos-navegantes | Nossa Senhora Aparecida                | Areias de Baixo        | Nossa Senhora Aparecida Areias de Baixo  ≠
   nossa-senhora-dos-navegantes | Nossa Senhora da Piedade               | Armação da Piedade     | Igreja Nossa Senhora da Piedade
   nossa-senhora-dos-navegantes | São Pedro                              | Canto dos Ganchos      | Igreja de São Pedro
-  sagrados-coracoes            | Sagrados Corações                      | Barreiros              | Paróquia dos Sagrados Corações
-  sagrados-coracoes            | Senhor Bom Jesus                       | Potecas                | Capela Senhor Bom Jesus
   sao-joao-batista-biguacu     | São João Batista                       | Encruzilhada           | Capela de São João  ≠
   sao-joao-batista-biguacu     | Nossa Senhora Aparecida                | Sorocaba do Sul        | Igreja Nossa Senhora Aparecida
   sao-joao-batista-biguacu     | Sagrado Coração de Jesus               | Sorocaba de Fora       | Igreja Sagrado Coração de Jesus

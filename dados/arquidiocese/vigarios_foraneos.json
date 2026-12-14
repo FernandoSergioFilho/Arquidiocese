@@ -1,0 +1,27 @@
+{
+ "_sobre": "Vigários Forâneos nomeados por Dom Wilson Tadeu Jönck, SCJ, Arcebispo de Florianópolis (Art. 11 do Estatuto das Foranias). Nomeação de 11/12/2026, válida por três anos (Art. 11 § 3). Nomes como na notícia; 'paroquia' é o id da paróquia no mapa.",
+ "nomeacao": "11/12/2026",
+ "validade": "3 anos (até dezembro de 2029)",
+ "fonte": "https://arquifln.org.br/destaques/arquidiocese-anuncia-novos-vigarios-foraneos-4/",
+ "documento": "https://arquifln.org.br/wp-content/uploads/2026/12/Nomeacao-Vigario-2026.pdf",
+ "vigarios": {
+  "centro-sul": {"nome": "Pe. Vânio da Silva", "paroquia": "lapa", "obs": "a notícia traz só 'Pe. Vânio'; sobrenome do pároco da Lapa e da nomeação de 2025"},
+  "norte": {"nome": "Pe. Celso Antunes Duarte", "paroquia": "lagoa"},
+  "continente": {"nome": "Pe. Valdemar Groh", "paroquia": "nossa-senhora-do-carmo"},
+  "sao-jose": {"nome": "Pe. Silviano Firmino Chaves, IMCIM", "paroquia": "santana-2"},
+  "barreiros": {"nome": "Pe. Sedemir Valmor de Melo", "paroquia": "sagrados-coracoes"},
+  "palhoca": {"nome": "Pe. Joel José Schvambach", "paroquia": "sao-francisco-de-assis"},
+  "santo-amaro": {"nome": "Pe. Tiago Vicente Santana", "paroquia": "sao-sebastiao"},
+  "biguacu": {"nome": "Pe. Elizandro Scarsi", "paroquia": "sao-joao-evangelista"},
+  "tijucas": {"nome": "Pe. Jorge Gelatti", "paroquia": "santana"},
+  "itapema": {"nome": "Pe. Adão Carlos Machado Marcelino", "paroquia": "nossa-senhora-da-imaculada-conceicao-2"},
+  "camboriu": {"nome": "Pe. André Schmitz", "paroquia": "divino-espirito-santo"},
+  "itajai": {"nome": "Pe. Márcio Alexandre Vignoli", "paroquia": "santissimo-sacramento"},
+  "brusque": {"nome": "Pe. Anderson Moacir Ramos", "paroquia": "santa-teresinha-2"}
+ },
+ "foranias_corrigidas": {
+  "_sobre": "Paróquias cuja página traz outra forania no cabeçalho, mas que a página da forania lista em Barreiros e cujo pároco foi nomeado Vigário Forâneo de Barreiros (2026: Sagrados Corações; 2025: São Judas Tadeu, Pe. Rafael Aléx Lima da Silva).",
+  "paroquia-sagrados-coracoes": "barreiros",
+  "paroquia-sao-judas-tadeu-2": "barreiros"
+ }
+}

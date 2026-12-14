@@ -681,6 +681,11 @@ aside h3{font:500 16px var(--font);color:var(--fg);margin:22px -24px 6px;padding
 .facts{display:grid;grid-template-columns:auto 1fr;gap:10px 16px;margin:14px 0 0;font-size:14px}
 .facts dt{color:var(--muted)} .facts dd{margin:0;min-width:0;overflow-wrap:anywhere}
 .facts a{color:var(--accent);text-decoration:none}
+.vigario{margin:16px 0 4px;padding:14px 16px;border:1px solid var(--rule);border-radius:12px;background:var(--chip)}
+.vigario .v-nome{font-size:17px;font-weight:600;margin-top:4px}
+.vigario .v-sub{font-size:13px;color:var(--muted);margin-top:2px}
+.vigario .facts{margin-top:10px;font-size:13px;gap:6px 14px}
+.vigario .j-acts{margin-top:10px}
 .note{font-size:13px;line-height:1.5;color:var(--muted);margin:10px 0 0}
 .note a{color:var(--accent);text-decoration:none}
 .stats{display:flex;gap:0;margin:16px 0 0;border:1px solid var(--rule);border-radius:12px;overflow:hidden}
@@ -1026,7 +1031,7 @@ function abrirJanelaIgreja(c){
     <div class="j-title">${esc(c.nome)}</div>
     <div class="j-sub">${esc(c.local)}${c.mun && c.mun !== c.local ? ' · ' + esc(c.mun) : ''}${c.ano?' · desde '+c.ano:''}<br>${esc(p.nome)}</div>
     <div class="j-${cl === 'ok' ? 'ok' : 'note'}">${txt}</div>
-    <div class="j-acts">${botao({tipo:'igreja',id:c.id},'Ver igreja',true)}${botao({tipo:'paroquia',id:p.id},'Ver paróquia')}${c.posicao==='osm'||c.posicao==='endereco'?'':botaoGoogle(c)}</div>`);
+    <div class="j-acts">${botao({tipo:'igreja',id:c.id},'Ver igreja',true)}${botao({tipo:'paroquia',id:p.id},'Ver paróquia')}${botao({tipo:'forania',id:p.forania},'Ver forania')}${c.posicao==='osm'||c.posicao==='endereco'?'':botaoGoogle(c)}</div>`);
 }
 document.getElementById('map').addEventListener('click', e => {
   const b = e.target.closest('.janela [data-sel]'); if (!b) return;
@@ -1059,7 +1064,7 @@ function crumbs(itens){
 }
 const ARQ = {t:'Arquidiocese', s:{tipo:'arq'}};
 const linhaParoquia = p => `<li><button data-sel='${JSON.stringify({tipo:'paroquia',id:p.id})}'><span class="sw" style="background:${modo==='forania'?CORES_FORANIA[p.forania]:cor(p.id)}"></span><span class="name">${esc(p.nome)}<br><small style="color:var(--muted)">${esc(p.municipio || '')}</small></span><span class="meta">${p.comunidades.length} igreja${p.comunidades.length>1?'s':''}</span></button></li>`;
-const linhaForania = f => `<li><button data-sel='${JSON.stringify({tipo:'forania',id:f.id})}'><span class="sw" style="background:${CORES_FORANIA[f.id]}"></span><span class="name">${esc(f.nome.replace('Forania ',''))}</span><span class="meta">${f.paroquias.length} paróquias</span></button></li>`;
+const linhaForania = f => `<li><button data-sel='${JSON.stringify({tipo:'forania',id:f.id})}'><span class="sw" style="background:${CORES_FORANIA[f.id]}"></span><span class="name">${esc(f.nome.replace('Forania ',''))}${f.vigario?`<br><small style="color:var(--muted)">Vigário: ${esc(f.vigario.nome)}</small>`:''}</span><span class="meta">${f.paroquias.length} paróquias</span></button></li>`;
 const linhaComunidade = (c, comParoquia) => `<li data-igreja="${esc(c.id)}"><button data-sel='${JSON.stringify({tipo:'igreja',id:c.id})}'><span class="ico">${ICONE(cor(c.paroquia.id), c.tipo, c.matriz?26:22)}</span><span class="name">${c.matriz?`<b>${c.tipo==='catedral'?'Catedral':'Matriz'}</b> · `:''}${esc(c.nome)}<br><small style="color:var(--muted)">${comParoquia?esc(c.paroquia.nome):esc(c.local)+(c.mun && c.mun!==c.local && !c.paroquia.ilha ?' · '+esc(c.mun):'')}${c.pos?'':' · sem localização'}</small></span><span class="meta">${c.ano||''}</span></button></li>`;
 const legenda = `<div class="legend-tipos">${['catedral','matriz','igreja','capela','santuario'].map(t => `<span>${ICONE('var(--legend)', t, 20)}${TIPOS[t].rot}</span>`).join('')}</div>`;
 const nPar = Object.keys(paroquia).length, nIgr = igrejas.length;
@@ -1094,6 +1099,14 @@ function render(){
     h += crumbs([ARQ, {t:f.nome}]);
     h += `<h2>${esc(f.nome)}</h2><div class="eyebrow" style="margin-top:0">${esc(ms.join(', '))}</div>`;
     h += `<div class="stats"><div><b>${f.paroquias.length}</b><small>Paróquias</small></div><div><b>${ni}</b><small>Igrejas</small></div><div><b>${ms.length}</b><small>Município${ms.length>1?'s':''}</small></div></div>`;
+    if (f.vigario){
+      const v = f.vigario, pv = paroquia[v.paroquia];
+      h += `<div class="vigario"><div class="eyebrow" style="margin:0">Vigário Forâneo</div><div class="v-nome">${esc(v.nome)}</div>`
+        + `<div class="v-sub">Pároco da ${esc(pv.nome)} · ${esc(pv.municipio)}</div>`
+        + `<dl class="facts"><dt>Nomeação</dt><dd>${esc(v.nomeacao)}, por Dom Wilson Tadeu Jönck, SCJ</dd><dt>Mandato</dt><dd>${esc(v.validade)}</dd>${pv.endereco?`<dt>Paróquia</dt><dd>${esc(pv.endereco)}</dd>`:''}${(pv.instagram||[]).length?`<dt>Instagram</dt><dd>${pv.instagram.map(i => `<a href="https://www.instagram.com/${encodeURIComponent(i)}/" target="_blank" rel="noopener">@${esc(i)}</a>`).join(', ')}</dd>`:''}</dl>`
+        + `<div class="j-acts">${botao({tipo:'paroquia',id:pv.id},'Ver paróquia do vigário')}</div>`
+        + `<p class="note" style="margin-top:10px">Fonte: <a href="${v.fonte}" target="_blank" rel="noopener">notícia da Arquidiocese</a> · <a href="${v.documento}" target="_blank" rel="noopener">documento oficial</a>.</p></div>`;
+    }
     h += `<h3>Paróquias</h3><ul class="list">${f.paroquias.map(linhaParoquia).join('')}</ul>`;
     if (f.outras.length) h += `<h3>Sem território (capelanias, reitoria, santuário)</h3><ul class="list">${f.outras.map(o => `<li><a class="ext" href="${o.fonte}" target="_blank" rel="noopener"><span class="sw" style="background:var(--muted);border-radius:50%;width:8px;height:8px"></span><span class="name">${esc(o.nome)}<br><small style="color:var(--muted)">${esc(o.municipio||'')}</small></span></a></li>`).join('')}</ul>`;
     h += `<p class="note">Fonte: <a href="${f.fonte}" target="_blank" rel="noopener">página da forania</a>.</p>`;
@@ -1101,7 +1114,7 @@ function render(){
     const p = paroquia[sel.id], f = forania[p.forania];
     h += crumbs([ARQ, {t:f.nome, s:{tipo:'forania',id:f.id}}, {t:'Paróquia'}]);
     h += `<h2>${esc(p.nome)}</h2>`;
-    h += `<dl class="facts"><dt>Município</dt><dd>${esc(p.municipio)}</dd>${p.paroco?`<dt>Pároco</dt><dd>${esc(p.paroco)}</dd>`:''}${p.criada?`<dt>Criação</dt><dd>${esc(p.criada.replace(/^Criada (a|em) /,''))}</dd>`:''}<dt>Endereço</dt><dd>${esc(p.endereco)}</dd>${(p.instagram||[]).length?`<dt>Instagram</dt><dd>${p.instagram.map(i => `<a href="https://www.instagram.com/${encodeURIComponent(i)}/" target="_blank" rel="noopener">@${esc(i)}</a>`).join(', ')}</dd>`:''}${(p.sites||[]).length?`<dt>Site</dt><dd>${p.sites.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/,'').replace(/\/$/,''))}</a>`).join('<br>')}</dd>`:''}</dl>`;
+    h += `<dl class="facts"><dt>Município</dt><dd>${esc(p.municipio)}</dd>${p.paroco?`<dt>Pároco</dt><dd>${esc(p.paroco)}${f.vigario && f.vigario.paroquia === p.id ? `<br><small style="color:var(--muted)">Vigário Forâneo da ${esc(f.nome)}</small>` : ''}</dd>`:''}${p.criada?`<dt>Criação</dt><dd>${esc(p.criada.replace(/^Criada (a|em) /,''))}</dd>`:''}<dt>Endereço</dt><dd>${esc(p.endereco)}</dd>${(p.instagram||[]).length?`<dt>Instagram</dt><dd>${p.instagram.map(i => `<a href="https://www.instagram.com/${encodeURIComponent(i)}/" target="_blank" rel="noopener">@${esc(i)}</a>`).join(', ')}</dd>`:''}${(p.sites||[]).length?`<dt>Site</dt><dd>${p.sites.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/,'').replace(/\/$/,''))}</a>`).join('<br>')}</dd>`:''}</dl>`;
     const sem = p.comunidades.filter(c => !c.pos).length;
     h += `<h3>Matriz e comunidades (${p.comunidades.length})</h3><p class="note" style="margin:-2px 0 8px">Todas marcadas no mapa${sem?`, menos ${sem} sem localização`:''}. Toque numa para ver os detalhes.</p>`;
     h += `<ul class="list" data-foco>${p.comunidades.map(c => linhaComunidade(c)).join('')}</ul>`;

@@ -733,7 +733,15 @@
      "municipio": "Florianópolis",
      "fonte": "https://arquifln.org.br/igrejas/reitoria-da-igreja-santa-catarina-de-alexandria/"
     }
-   ]
+   ],
+   "vigario": {
+    "nome": "Pe. Vânio da Silva",
+    "paroquia": "lapa",
+    "nomeacao": "11/12/2026",
+    "validade": "3 anos (até dezembro de 2029)",
+    "fonte": "https://arquifln.org.br/destaques/arquidiocese-anuncia-novos-vigarios-foraneos-4/",
+    "documento": "https://arquifln.org.br/wp-content/uploads/2026/12/Nomeacao-Vigario-2026.pdf"
+   }
   },
   {
    "id": "norte",
@@ -1415,7 +1423,15 @@
      "municipio": "Florianópolis",
      "fonte": "https://arquifln.org.br/igrejas/capelania-militar-santa-catarina-exercito/"
     }
-   ]
+   ],
+   "vigario": {
+    "nome": "Pe. Celso Antunes Duarte",
+    "paroquia": "lagoa",
+    "nomeacao": "11/12/2026",
+    "validade": "3 anos (até dezembro de 2029)",
+    "fonte": "https://arquifln.org.br/destaques/arquidiocese-anuncia-novos-vigarios-foraneos-4/",
+    "documento": "https://arquifln.org.br/wp-content/uploads/2026/12/Nomeacao-Vigario-2026.pdf"
+   }
   },
   {
    "id": "continente",
@@ -1679,7 +1695,15 @@
      "municipio": "Florianópolis",
      "fonte": "https://arquifln.org.br/igrejas/capelania-militar-nossa-senhora-dos-navegantes-marinha/"
     }
-   ]
+   ],
+   "vigario": {
+    "nome": "Pe. Valdemar Groh",
+    "paroquia": "nossa-senhora-do-carmo",
+    "nomeacao": "11/12/2026",
+    "validade": "3 anos (até dezembro de 2029)",
+    "fonte": "https://arquifln.org.br/destaques/arquidiocese-anuncia-novos-vigarios-foraneos-4/",
+    "documento": "https://arquifln.org.br/wp-content/uploads/2026/12/Nomeacao-Vigario-2026.pdf"
+   }
   },
   {
    "id": "sao-jose",
@@ -1998,36 +2022,17 @@
       "saofranciscodeassis.psfa"
      ],
      "sites": []
-    },
-    {
-     "id": "sao-judas-tadeu-2",
-     "nome": "Paróquia São Judas Tadeu",
-     "municipio": "São José",
-     "endereco": "Rua Capitão Pedro Leite, 406 Barreiros88117-600 São José – SC",
-     "paroco": "Pe. Rafael Aléx Lima da Silva",
-     "criada": "Criada a 18 de fevereiro de 1983",
-     "fonte": "https://arquifln.org.br/igrejas/paroquia-sao-judas-tadeu-2/",
-     "comunidades": [
-      {
-       "nome": "São Judas Tadeu",
-       "local": "Barreiros",
-       "ano": "1983",
-       "matriz": true,
-       "lat": -27.5743,
-       "lng": -48.6098,
-       "posicao": "endereco",
-       "municipio": "São José"
-      }
-     ],
-     "instagram": [
-      "paroquiasaojudastadeubarreiros"
-     ],
-     "sites": [
-      "https://saojudastadeubarreiros.org.br/"
-     ]
     }
    ],
-   "outras": []
+   "outras": [],
+   "vigario": {
+    "nome": "Pe. Silviano Firmino Chaves, IMCIM",
+    "paroquia": "santana-2",
+    "nomeacao": "11/12/2026",
+    "validade": "3 anos (até dezembro de 2029)",
+    "fonte": "https://arquifln.org.br/destaques/arquidiocese-anuncia-novos-vigarios-foraneos-4/",
+    "documento": "https://arquifln.org.br/wp-content/uploads/2026/12/Nomeacao-Vigario-2026.pdf"
+   }
   },
   {
    "id": "barreiros",
@@ -2201,6 +2206,107 @@
      "sites": []
     },
     {
+     "id": "sagrados-coracoes",
+     "nome": "Paróquia Sagrados Corações",
+     "municipio": "São José",
+     "endereco": "Rua Pedro Bunn, 87 – Barreiros88111-120 São José – SC",
+     "paroco": "Pe. Sedemir Melo",
+     "criada": "Criada a 25 de novembro de 1960",
+     "fonte": "https://arquifln.org.br/igrejas/paroquia-sagrados-coracoes/",
+     "comunidades": [
+      {
+       "nome": "Sagrados Corações",
+       "local": "Barreiros",
+       "ano": "1960",
+       "matriz": true,
+       "lat": -27.56665,
+       "lng": -48.617793,
+       "posicao": "osm",
+       "nome_osm": "Paróquia dos Sagrados Corações",
+       "endereco_site": "Rua Pedro Bunn, 87",
+       "municipio": "São José"
+      },
+      {
+       "nome": "Nossa Senhora Aparecida",
+       "local": "Jardim Sol e Mar",
+       "ano": "1985",
+       "matriz": false,
+       "posicao": "rua",
+       "lat": -27.5731,
+       "lng": -48.6315,
+       "endereco_site": "Rua Alverina Maria da Silva, S/N",
+       "municipio": "São José"
+      },
+      {
+       "nome": "Nossa Senhora de Lourdes",
+       "local": "Barreiros",
+       "ano": "1912",
+       "matriz": false,
+       "lat": -27.557207,
+       "lng": -48.618105,
+       "posicao": "cnefe",
+       "local_osm": "Barreiros (village)",
+       "endereco_site": "Rua Heriberto Hulse, S/N",
+       "cnefe": "IGREJA NOSSASENHORA DE LOURDES · RUA HERIBERTO HULSE · BARREIROS (nome e localidade)",
+       "municipio": "São José"
+      },
+      {
+       "nome": "Santa Maria dos Anjos",
+       "local": "Pedregal",
+       "ano": "1986",
+       "matriz": false,
+       "lat": -27.572418,
+       "lng": -48.642989,
+       "posicao": "cnefe",
+       "local_osm": "Pedregal (suburb)",
+       "endereco_site": "Rua Santa Maria dos Anjos (Rua 87), 3098 – Pedregal",
+       "cnefe": "IGREJA CATOLICA · RUA SANTA MARIA DOS ANJOS, 3098 · PEDREGAL (única igreja da localidade)",
+       "municipio": "São José"
+      },
+      {
+       "nome": "Santo Antônio",
+       "local": "Major Durval",
+       "ano": "2015",
+       "matriz": false,
+       "lat": -27.5723,
+       "lng": -48.6345,
+       "posicao": "rua",
+       "local_osm": "Rua Major Durval (residential)",
+       "endereco_site": "Rua Major Durval, 2289",
+       "municipio": "São José"
+      },
+      {
+       "nome": "Senhor Bom Jesus",
+       "local": "Potecas",
+       "ano": "1960",
+       "matriz": false,
+       "lat": -27.572116,
+       "lng": -48.649906,
+       "posicao": "osm",
+       "nome_osm": "Capela Senhor Bom Jesus",
+       "endereco_site": "Rua Kiliano Hames, S/N",
+       "municipio": "São José"
+      },
+      {
+       "nome": "São Francisco de Assis",
+       "local": "Bairro Ipiranga",
+       "ano": "1985",
+       "matriz": false,
+       "posicao": "rua",
+       "lat": -27.5727,
+       "lng": -48.6429,
+       "endereco_site": "Rua João Paulo Gaspar, 1687",
+       "municipio": "São José"
+      }
+     ],
+     "instagram": [
+      "sagradoscoracoes"
+     ],
+     "sites": [
+      "http://www.sagradoscoracoes.org.br"
+     ]
+    },
+    {
      "id": "santa-cruz",
      "nome": "Paróquia Santa Cruz",
      "municipio": "São José",
@@ -2281,9 +2387,44 @@
      "sites": [
       "http://www.pscruz.org.br"
      ]
+    },
+    {
+     "id": "sao-judas-tadeu-2",
+     "nome": "Paróquia São Judas Tadeu",
+     "municipio": "São José",
+     "endereco": "Rua Capitão Pedro Leite, 406 Barreiros88117-600 São José – SC",
+     "paroco": "Pe. Rafael Aléx Lima da Silva",
+     "criada": "Criada a 18 de fevereiro de 1983",
+     "fonte": "https://arquifln.org.br/igrejas/paroquia-sao-judas-tadeu-2/",
+     "comunidades": [
+      {
+       "nome": "São Judas Tadeu",
+       "local": "Barreiros",
+       "ano": "1983",
+       "matriz": true,
+       "lat": -27.5743,
+       "lng": -48.6098,
+       "posicao": "endereco",
+       "municipio": "São José"
+      }
+     ],
+     "instagram": [
+      "paroquiasaojudastadeubarreiros"
+     ],
+     "sites": [
+      "https://saojudastadeubarreiros.org.br/"
+     ]
     }
    ],
-   "outras": []
+   "outras": [],
+   "vigario": {
+    "nome": "Pe. Sedemir Valmor de Melo",
+    "paroquia": "sagrados-coracoes",
+    "nomeacao": "11/12/2026",
+    "validade": "3 anos (até dezembro de 2029)",
+    "fonte": "https://arquifln.org.br/destaques/arquidiocese-anuncia-novos-vigarios-foraneos-4/",
+    "documento": "https://arquifln.org.br/wp-content/uploads/2026/12/Nomeacao-Vigario-2026.pdf"
+   }
   },
   {
    "id": "biguacu",
@@ -2540,107 +2681,6 @@
       "paroquiagovernadorcelsoramos"
      ],
      "sites": []
-    },
-    {
-     "id": "sagrados-coracoes",
-     "nome": "Paróquia Sagrados Corações",
-     "municipio": "São José",
-     "endereco": "Rua Pedro Bunn, 87 – Barreiros88111-120 São José – SC",
-     "paroco": "Pe. Sedemir Melo",
-     "criada": "Criada a 25 de novembro de 1960",
-     "fonte": "https://arquifln.org.br/igrejas/paroquia-sagrados-coracoes/",
-     "comunidades": [
-      {
-       "nome": "Sagrados Corações",
-       "local": "Barreiros",
-       "ano": "1960",
-       "matriz": true,
-       "lat": -27.56665,
-       "lng": -48.617793,
-       "posicao": "osm",
-       "nome_osm": "Paróquia dos Sagrados Corações",
-       "endereco_site": "Rua Pedro Bunn, 87",
-       "municipio": "São José"
-      },
-      {
-       "nome": "Nossa Senhora Aparecida",
-       "local": "Jardim Sol e Mar",
-       "ano": "1985",
-       "matriz": false,
-       "posicao": "rua",
-       "lat": -27.5731,
-       "lng": -48.6315,
-       "endereco_site": "Rua Alverina Maria da Silva, S/N",
-       "municipio": "São José"
-      },
-      {
-       "nome": "Nossa Senhora de Lourdes",
-       "local": "Barreiros",
-       "ano": "1912",
-       "matriz": false,
-       "lat": -27.557207,
-       "lng": -48.618105,
-       "posicao": "cnefe",
-       "local_osm": "Barreiros (village)",
-       "endereco_site": "Rua Heriberto Hulse, S/N",
-       "cnefe": "IGREJA NOSSASENHORA DE LOURDES · RUA HERIBERTO HULSE · BARREIROS (nome e localidade)",
-       "municipio": "São José"
-      },
-      {
-       "nome": "Santa Maria dos Anjos",
-       "local": "Pedregal",
-       "ano": "1986",
-       "matriz": false,
-       "lat": -27.572418,
-       "lng": -48.642989,
-       "posicao": "cnefe",
-       "local_osm": "Pedregal (suburb)",
-       "endereco_site": "Rua Santa Maria dos Anjos (Rua 87), 3098 – Pedregal",
-       "cnefe": "IGREJA CATOLICA · RUA SANTA MARIA DOS ANJOS, 3098 · PEDREGAL (única igreja da localidade)",
-       "municipio": "São José"
-      },
-      {
-       "nome": "Santo Antônio",
-       "local": "Major Durval",
-       "ano": "2015",
-       "matriz": false,
-       "lat": -27.5723,
-       "lng": -48.6345,
-       "posicao": "rua",
-       "local_osm": "Rua Major Durval (residential)",
-       "endereco_site": "Rua Major Durval, 2289",
-       "municipio": "São José"
-      },
-      {
-       "nome": "Senhor Bom Jesus",
-       "local": "Potecas",
-       "ano": "1960",
-       "matriz": false,
-       "lat": -27.572116,
-       "lng": -48.649906,
-       "posicao": "osm",
-       "nome_osm": "Capela Senhor Bom Jesus",
-       "endereco_site": "Rua Kiliano Hames, S/N",
-       "municipio": "São José"
-      },
-      {
-       "nome": "São Francisco de Assis",
-       "local": "Bairro Ipiranga",
-       "ano": "1985",
-       "matriz": false,
-       "posicao": "rua",
-       "lat": -27.5727,
-       "lng": -48.6429,
-       "endereco_site": "Rua João Paulo Gaspar, 1687",
-       "municipio": "São José"
-      }
-     ],
-     "instagram": [
-      "sagradoscoracoes"
-     ],
-     "sites": [
-      "http://www.sagradoscoracoes.org.br"
-     ]
     },
     {
      "id": "sao-joao-batista-biguacu",
@@ -3073,7 +3113,15 @@
      ]
     }
    ],
-   "outras": []
+   "outras": [],
+   "vigario": {
+    "nome": "Pe. Elizandro Scarsi",
+    "paroquia": "sao-joao-evangelista",
+    "nomeacao": "11/12/2026",
+    "validade": "3 anos (até dezembro de 2029)",
+    "fonte": "https://arquifln.org.br/destaques/arquidiocese-anuncia-novos-vigarios-foraneos-4/",
+    "documento": "https://arquifln.org.br/wp-content/uploads/2026/12/Nomeacao-Vigario-2026.pdf"
+   }
   },
   {
    "id": "palhoca",
@@ -4170,7 +4218,15 @@
      "sites": []
     }
    ],
-   "outras": []
+   "outras": [],
+   "vigario": {
+    "nome": "Pe. Joel José Schvambach",
+    "paroquia": "sao-francisco-de-assis",
+    "nomeacao": "11/12/2026",
+    "validade": "3 anos (até dezembro de 2029)",
+    "fonte": "https://arquifln.org.br/destaques/arquidiocese-anuncia-novos-vigarios-foraneos-4/",
+    "documento": "https://arquifln.org.br/wp-content/uploads/2026/12/Nomeacao-Vigario-2026.pdf"
+   }
   },
   {
    "id": "santo-amaro",
@@ -5133,7 +5189,15 @@
      "sites": []
     }
    ],
-   "outras": []
+   "outras": [],
+   "vigario": {
+    "nome": "Pe. Tiago Vicente Santana",
+    "paroquia": "sao-sebastiao",
+    "nomeacao": "11/12/2026",
+    "validade": "3 anos (até dezembro de 2029)",
+    "fonte": "https://arquifln.org.br/destaques/arquidiocese-anuncia-novos-vigarios-foraneos-4/",
+    "documento": "https://arquifln.org.br/wp-content/uploads/2026/12/Nomeacao-Vigario-2026.pdf"
+   }
   },
   {
    "id": "tijucas",
@@ -6152,7 +6216,15 @@
      "municipio": "Nova Trento",
      "fonte": "https://arquifln.org.br/igrejas/santuario-santa-paulina/"
     }
-   ]
+   ],
+   "vigario": {
+    "nome": "Pe. Jorge Gelatti",
+    "paroquia": "santana",
+    "nomeacao": "11/12/2026",
+    "validade": "3 anos (até dezembro de 2029)",
+    "fonte": "https://arquifln.org.br/destaques/arquidiocese-anuncia-novos-vigarios-foraneos-4/",
+    "documento": "https://arquifln.org.br/wp-content/uploads/2026/12/Nomeacao-Vigario-2026.pdf"
+   }
   },
   {
    "id": "itapema",
@@ -6479,7 +6551,15 @@
      "sites": []
     }
    ],
-   "outras": []
+   "outras": [],
+   "vigario": {
+    "nome": "Pe. Adão Carlos Machado Marcelino",
+    "paroquia": "nossa-senhora-da-imaculada-conceicao-2",
+    "nomeacao": "11/12/2026",
+    "validade": "3 anos (até dezembro de 2029)",
+    "fonte": "https://arquifln.org.br/destaques/arquidiocese-anuncia-novos-vigarios-foraneos-4/",
+    "documento": "https://arquifln.org.br/wp-content/uploads/2026/12/Nomeacao-Vigario-2026.pdf"
+   }
   },
   {
    "id": "camboriu",
@@ -7062,7 +7142,15 @@
      "sites": []
     }
    ],
-   "outras": []
+   "outras": [],
+   "vigario": {
+    "nome": "Pe. André Schmitz",
+    "paroquia": "divino-espirito-santo",
+    "nomeacao": "11/12/2026",
+    "validade": "3 anos (até dezembro de 2029)",
+    "fonte": "https://arquifln.org.br/destaques/arquidiocese-anuncia-novos-vigarios-foraneos-4/",
+    "documento": "https://arquifln.org.br/wp-content/uploads/2026/12/Nomeacao-Vigario-2026.pdf"
+   }
   },
   {
    "id": "itajai",
@@ -7789,7 +7877,15 @@
      "municipio": "Itajaí",
      "fonte": "https://arquifln.org.br/igrejas/capelania-spiritus-veritatis/"
     }
-   ]
+   ],
+   "vigario": {
+    "nome": "Pe. Márcio Alexandre Vignoli",
+    "paroquia": "santissimo-sacramento",
+    "nomeacao": "11/12/2026",
+    "validade": "3 anos (até dezembro de 2029)",
+    "fonte": "https://arquifln.org.br/destaques/arquidiocese-anuncia-novos-vigarios-foraneos-4/",
+    "documento": "https://arquifln.org.br/wp-content/uploads/2026/12/Nomeacao-Vigario-2026.pdf"
+   }
   },
   {
    "id": "brusque",
@@ -8563,7 +8659,15 @@
      ]
     }
    ],
-   "outras": []
+   "outras": [],
+   "vigario": {
+    "nome": "Pe. Anderson Moacir Ramos",
+    "paroquia": "santa-teresinha-2",
+    "nomeacao": "11/12/2026",
+    "validade": "3 anos (até dezembro de 2029)",
+    "fonte": "https://arquifln.org.br/destaques/arquidiocese-anuncia-novos-vigarios-foraneos-4/",
+    "documento": "https://arquifln.org.br/wp-content/uploads/2026/12/Nomeacao-Vigario-2026.pdf"
+   }
   }
  ]
 }

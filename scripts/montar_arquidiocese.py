@@ -247,6 +247,7 @@ def main(arq_bairros, arq_municipios):
         return None
 
     api_cat = json.loads((D / "api_categorias.json").read_text(encoding="utf-8"))
+    VIG = json.loads((D / "vigarios_foraneos.json").read_text(encoding="utf-8"))
     redes = json.loads((D / "redes.json").read_text(encoding="utf-8"))
     ilha_par = {p["id"]: p for f in ilha["foranias"] for p in f["paroquias"]}
     # quantas comunidades com o mesmo nome existem em cada município (busca por nome no município só vale se for única)
@@ -261,6 +262,9 @@ def main(arq_bairros, arq_municipios):
         # forania: maioria entre cabeçalho da página da paróquia, classificação interna do site e lista da página da forania
         # forania: cabeçalho da página da paróquia; se faltar, a classificação interna do site
         fid = forania_txt(p.get("forania_corrigida")) or forania_txt(p["forania"]) or (api_cat.get(p["slug"]) or [None])[0]
+        if p["slug"] in VIG["foranias_corrigidas"]:  # nomeações de Vigário Forâneo + página da forania (ver vigarios_foraneos.json)
+            print("  forania corrigida:", p["slug"], fid, "->", VIG["foranias_corrigidas"][p["slug"]])
+            fid = VIG["foranias_corrigidas"][p["slug"]]
         cat = (api_cat.get(p["slug"]) or [None])[0]
         if cat and cat != fid:
             print("  ATENÇÃO forania: cabeçalho", fid, "x site", cat, p["slug"])
@@ -693,6 +697,14 @@ def main(arq_bairros, arq_municipios):
             fundo.append({"type": "Feature", "properties": {"nome": m}, "geometry": arred(geom, 4)})
     limites = [{"type": "Feature", "properties": {"nome": m, "ponto": [round(mun_geom[m].representative_point().y, 4), round(mun_geom[m].representative_point().x, 4)]},
                 "geometry": arred(mun_geom[m].boundary.simplify(0.0004), 4)} for m in sorted(nossos) if m in mun_geom]
+
+    # Vigário Forâneo de cada forania (a paróquia dele tem de estar na forania)
+    for fid, v in VIG["vigarios"].items():
+        par = next((x for x in fs[fid]["paroquias"] if x["id"] == v["paroquia"]), None)
+        assert par, f"vigário forâneo de {fid}: paróquia {v['paroquia']} não está nessa forania"
+        fs[fid]["vigario"] = {"nome": v["nome"], "paroquia": v["paroquia"], "nomeacao": VIG["nomeacao"], "validade": VIG["validade"],
+                              "fonte": VIG["fonte"], "documento": VIG["documento"]}
+    assert set(VIG["vigarios"]) == set(fs), "falta vigário forâneo em alguma forania"
 
     contagem = Counter(c.get("posicao", "sem") for _, c in todas_igrejas)
     print("posição das igrejas:", contagem, "total", len(todas_igrejas))
