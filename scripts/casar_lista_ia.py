@@ -26,7 +26,7 @@ NAO_CATOLICA = re.compile(r"evang|assembl|batista|adventista|universal|quadrangu
                           r"[uú]ltimos dias|congrega[cç][aã]o crist|maranata|deus [eé] amor|mundial|renascer|metodista|umbanda|"
                           r"candombl|templo|minist[eé]rio|igreja de cristo|igreja crist[aã]|pentecost|sara nossa|bola de neve|"
                           r"videira|internacional da gra[cç]a|nazareno|anglican|ortodox|kardec|budis|mesquita|sinagoga|"
-                          r"wesley|cristo vive|vida nova|lagoinha|tabern[aá]culo|reino de deus|avivamento|jeov|ieclb|betel|sinodal|maranata|getsemani|sal[aã]o (de )?festas|terr?[ei]+ro|fonte de vida", re.I)
+                          r"wesley|cristo vive|vida nova|lagoinha|tabern[aá]culo|reino de deus|avivamento|jeov|ieclb|betel|sinodal|maranata|getsemani|sal[aã]o (de )?festas|terr?[ei]+ro|fonte de vida|gadareno", re.I)
 CIDADE_GRANDE = {"Florianópolis", "São José", "Palhoça", "Biguaçu", "Itajaí", "Balneário Camboriú", "Brusque", "Itapema", "Camboriú"}
 ABREV = {"r": "rua", "av": "avenida", "rod": "rodovia", "estr": "estrada", "est": "estrada", "serv": "servidao", "tv": "travessa",
          "trav": "travessa", "al": "alameda", "pca": "praca", "ver": "vereador", "cap": "capitao", "dr": "doutor", "pe": "padre",
@@ -82,8 +82,11 @@ def nome_bate(nome_cnefe, nome_com):
 def outro_lugar(r, c, num):
     """Registro que não é a própria igreja: Cúria, salão, gruta, secretaria... (a não ser que cite a devoção da comunidade),
     ou com número de casa longe do número do endereço."""
-    if re.search(r"(?i)c[uú]ria|sal[aã]o|centro social|secretaria|casa paroquial|pavilh|\bgruta\b", r["nome"]) and not nome_bate(r["nome"], c["nome"]):
+    if re.search(r"(?i)c[uú]ria|sal[aã]o|galp[aã]o|centro social|secretaria|casa paroquial|pavilh|\bgruta\b", r["nome"]) and not nome_bate(r["nome"], c["nome"]):
         return not (re.search(r"(?i)\bgruta\b", r["nome"]) and re.search(r"(?i)gruta", c["nome"] + " " + c["local"]))
+    if (r["nome"] or "").strip() and not re.search(r"(?i)igreja|capela|par[oó]quia|comunidade|gruta|santu[aá]rio|cat[oó]lic|matriz|templo|"
+                                                 r"s[aã]o |santa |santo |nossa|senhor|divino|sagrad|cristo", r["nome"]):
+        return True  # registro do Censo que não é templo (laboratório, escola...)
     n = str(r["numero"])
     if num and num.isdigit() and n.isdigit() and int(n) > 0 and abs(int(n) - int(num)) > 60 and not nome_bate(r["nome"], c["nome"]):
         return True

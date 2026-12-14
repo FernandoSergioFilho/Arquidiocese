@@ -1,0 +1,36 @@
+=== Forania Tijucas ===
+
+Paróquia Sant'Ana (Canelinha) — matriz: Rua Cantório Florentino da Silva, 1785 – Centro – 88230-000 – Canelinha/SC
+TIJ01 | R. Ludovico Boni, 247 - Moura, Canelinha - SC, 88230-000 | ? | ? | ficha do Google Maps (Capela Imaculada Conceição)
+TIJ02 | Estrada Geral Papagaios, s/n - Papagaios, Canelinha - SC, 88230-000 | ? | ? | ficha do Google Maps (Capela Nossa Senhora Aparecida)
+TIJ03 | R. dos Tucanos, s/n - Cobre, Canelinha - SC, 88230-000 | ? | ? | ficha do Google Maps (Comunidade Nossa Senhora de Fátima)
+TIJ04 | ?, s/n - Vila Nova / Moura, Canelinha - SC, 88230-000 | ? | ? | ficha do Google Maps (Comunidade São João Batista - Vila Nova)
+
+Paróquia São João Batista (São João Batista) — matriz: Praça Capitão Amorim, 6 – Centro – São João Batista/SC | CEP 88240-000
+TIJ05 | R. Antônio Luiz Tamanini, s/n - Carmelo, São João Batista - SC, 88240-000 | ? | ? | ficha do Google Maps (Igreja Divino Espírito Santo)
+TIJ06 | R. José Antônio Soares, 3472 - Ribanceira do Sul, São João Batista - SC, 88240-000 | ? | ? | ficha do Google Maps (Capela Nossa Sra. de Fátima - Ribanceira do Sul)
+TIJ07 | NÃO ENCONTRADA
+TIJ08 | NÃO ENCONTRADA
+TIJ09 | ?, s/n - Fernandes, São João Batista - SC, 88240-000 | ? | ? | ficha do Google Maps (Capela São Cristóvão - Fernandes)
+
+Paróquia São Sebastião - Tijucas (Tijucas) — matriz: Rua Marechal Deodoro, 30 Centro88200-000 Tijucas – SC
+TIJ10 | Rua Cel. Buchelle, 748 (Rua Marechal Deodoro, 55 - Lar Santa Maria da Paz) - Centro, Tijucas - SC, 88200-184 | ? | ? | ficha do Google Maps (Capela Espírito Santo)
+TIJ11 | NÃO ENCONTRADA
+TIJ29 | Rua Marechal Deodoro, 02 (Hospital São José) - Centro, Tijucas - SC, 88200-000 | ? | ? | ficha do Google Maps (Hospital São José)
+TIJ12 | NÃO ENCONTRADA
+TIJ13 | Av. Hercílio Luz, 1478 - Universitário, Tijucas - SC, 88200-000 | ? | ? | ficha do Google Maps (Capela Santa Teresinha)
+TIJ14 | NÃO ENCONTRADA
+TIJ15 | R. José Laus, 95 - XV de Novembro, Tijucas - SC, 88200-000 | ? | ? | ficha do Google Maps (Igreja de São Brás)
+TIJ16 | NÃO ENCONTRADA
+
+Paróquia São Virgílio (Nova Trento) — matriz: Rua Santo Inácio, 170 Centro88270-000 Nova Trento – SC
+TIJ17 | NÃO ENCONTRADA
+TIJ18 | NÃO ENCONTRADA
+TIJ19 | R. Nossa Sra. do Bom Socorro, s/n - Morro da Cruz, Nova Trento - SC, 88270-000 | ? | ? | ficha do Google Maps (Santuário Nossa Senhora do Bom Socorro - Morro da Cruz)
+TIJ20 | NÃO ENCONTRADA
+TIJ21 | NÃO ENCONTRADA
+
+Paróquia Senhor Bom Jesus (Major Gercino) — matriz: Rua Pedro Gomes, 164 – Centro88260-000 Major Gercino – SC
+TIJ22 | NÃO ENCONTRADA
+TIJ23 | NÃO ENCONTRADA
+TIJ24 | NÃO ENCONTRADA

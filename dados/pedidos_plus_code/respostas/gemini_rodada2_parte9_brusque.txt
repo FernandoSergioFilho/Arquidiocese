@@ -1,0 +1,35 @@
+=== Forania Brusque ===
+
+Paróquia Nossa Senhora de Azambuja (Brusque) — matriz: R. Azambuja, 1076 – Azambuja 88353-700 – Brusque – SC
+BRU01 | ?, s/n - Souza Cruz (Cemitério Parque da Saudade), Brusque - SC, ? | ? | ? | ficha do Google Maps (Capela da Ressurreição do Cemitério Parque da Saudade)
+
+Paróquia Santa Catarina (Brusque) — matriz: Rua Ludovico Merico, 52 – Dom Joaquim – 88359-240 – Brusque – SC
+BRU02 | R. Octaviano Rosa, 12886 - Dom Joaquim (Taquaruçu), Brusque - SC, 88359-000 | ? | ? | ficha do Google Maps (Capela Nossa Senhora de Fátima - Taquaruçú)
+BRU03 | R. Min. Lindolfo Color, s/n - Rio Branco / Azambuja, Brusque - SC, 88353-370 | ? | ? | ficha do Google Maps (Capela São José Operário)
+BRU04 | NÃO ENCONTRADA
+
+Paróquia Santa Teresinha (Brusque) — matriz: Rua Santos Dumont, 1488 – Santa Teresinha – 88352-202 – Brusque/SC
+BRU05 | NÃO ENCONTRADA
+BRU06 | Rua do Mineral, s/n - Limoeiro, Brusque - SC, ? | ? | ? | araguaiabrusque.com.br (Comunidade Nossa Senhora do Perpétuo Socorro)
+BRU07 | R. Guilherme Steffen, 1840-2096 - Steffen (Ema II), Brusque - SC, ? | ? | ? | ficha do Google Maps (Igreja São Francisco de Assis)
+BRU08 | NÃO ENCONTRADA
+BRU09 | R. Paulina Gervasi Benvenutti, s/n - Limeira (Lot. Cyro Gevaerd), Brusque - SC, ? | ? | ? | ficha do Google Maps (Igreja São João Paulo II)
+BRU10 | NÃO ENCONTRADA
+BRU11 | NÃO ENCONTRADA
+
+Paróquia São José (Botuverá) — matriz: Rua Padre Carlos Enderlin, 215 – Centro – 88370-000 – Botuverá/SC
+BRU12 | ?, s/n - Areia Alta, Botuverá - SC, 88370-000 | ? | ? | ficha do Google Maps (Capela de Santo Amaro)
+BRU13 | NÃO ENCONTRADA
+BRU14 | NÃO ENCONTRADA
+
+Paróquia São Judas Tadeu (Brusque) — matriz: Rua Santa Cruz, 177 – Águas Claras – 88353-600 – Brusque/SC
+BRU15 | Rua PM-020 / R. João XXIII, 13 - Primeiro de Maio, Brusque - SC, 88353-530 | ? | ? | ficha do Google Maps (Capela Sagrada Família)
+
+Paróquia São Luís Gonzaga (Brusque) — matriz: Rua Padre Gattone, 75 – Centro – 88350-350 – Brusque – SC
+BRU23 | R. Carlos Henrique Bruns, 388 - São Luiz, Brusque - SC, 88351-300 | ? | ? | ficha do Google Maps (Capela Cristo Rei)
+BRU24 | R. Dr. Waldir Walendowsky, 149 - Jardim Maluche, Brusque - SC, 88354-670 | ? | ? | ficha do Google Maps (Comunidade Nossa Senhora de Fátima)
+BRU16 | R. São Pedro, 1717 - São Pedro, Brusque - SC, 88351-400 | ? | ? | ficha do Google Maps (Capela Nossa Senhora de Lourdes)
+BRU17 | Rua Capela Santo Antônio, s/n - Azambuja / Volta Grande, Brusque - SC, 88353-470 | ? | ? | ficha do Google Maps
+BRU18 | NÃO ENCONTRADA
+BRU19 | NÃO ENCONTRADA
+BRU20 | Rua Pedro Fantoni, s/n - Bateas, Brusque - SC, 88355-000 | ? | ? | enciclopedia.brusque.sc.gov.br (Capela São João Batista)

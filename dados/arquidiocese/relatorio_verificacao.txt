@@ -256,10 +256,13 @@
   sao-luis-gonzaga             | Santa Rita                             | Santa Rita             | Capela Santa Rita de Cássia  ≠
 
 == 6. Mesma coordenada para igrejas diferentes
+   (-27.4127, -48.71851) ['sao-joao-batista-biguacu:Senhor Bom Jesus', 'sao-joao-evangelista:Senhor Bom Jesus']
+   (-27.36869, -48.77394) ['sao-joao-batista-biguacu:São José', 'sao-joao-evangelista:São José']
    (-27.45677, -48.74467) ['sao-joao-batista-biguacu:São Sebastião', 'sao-joao-evangelista:São Sebastião']
+   (-27.0741, -48.90772) ['santa-teresinha-2:São Francisco de Assis', 'sao-luis-gonzaga:Nossa Senhora Aparecida']
 
 == 7. Distância de cada igreja até a matriz (> 15 km)
-  sao-joao-evangelista           São José                            Amâncio               18.1 km (localidade)
+  sao-joao-evangelista           São José                            Amâncio               18.3 km (pluscode)
   nossa-senhora-da-imaculada-con Nossa Senhora de Fátima             Invernadinha          18.8 km (pluscode)
   nossa-senhora-da-imaculada-con São Francisco de Assis              Rio Novo              21.7 km (osm)
   nossa-senhora-da-imaculada-con São José Barra                      Clara                 15.1 km (cnefe)
@@ -281,4 +284,4 @@
   sao-jose                       Santa Teresinha                     Vargem Grande         15.6 km (osm)
 
 == 8. Resumo das posições
-   Counter({'osm': 287, 'cnefe': 126, 'aprox': 86, 'localidade': 79, 'rua_google': 24, 'rua': 19, 'bairro': 15, 'endereco': 13, 'endereco_google': 4, 'pluscode': 2})
+   Counter({'osm': 287, 'cnefe': 145, 'aprox': 75, 'localidade': 61, 'rua_google': 30, 'rua': 19, 'bairro': 14, 'endereco': 13, 'endereco_google': 7, 'pluscode': 4})

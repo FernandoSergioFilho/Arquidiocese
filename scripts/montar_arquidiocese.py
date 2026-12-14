@@ -143,7 +143,7 @@ def main(arq_bairros, arq_municipios):
                               r"[uú]ltimos dias|congrega[cç][aã]o crist|maranata|deus [eé] amor|mundial|renascer|metodista|umbanda|"
                               r"candombl|templo|minist[eé]rio|igreja de cristo|igreja crist[aã]|pentecost|sara nossa|bola de neve|"
                               r"videira|internacional da gra[cç]a|nazareno|anglican|ortodox|kardec|budis|mesquita|sinagoga|"
-                              r"wesley|apost[oó]lica renascer|cristo vive|vida nova|lagoinha|tabernáculo|tabernaculo|terr?[ei]+ro|fonte de vida", re.I)
+                              r"wesley|apost[oó]lica renascer|cristo vive|vida nova|lagoinha|tabernáculo|tabernaculo|terr?[ei]+ro|fonte de vida|gadareno", re.I)
     for k, v in cache.items():
         for x in v or []:
             if not isinstance(x, dict) or x.get("type") != "place_of_worship":

@@ -177,6 +177,19 @@
    },
    "cnefe": "Comunidade Catolica De Santa Luzia, Rua Teodoro Manoel Dias, 270"
   },
+  "guadalupe|Santa Cruz|Vargem Grande I": {
+   "lat": -27.469209,
+   "lng": -48.444356,
+   "posicao": "endereco_google",
+   "endereco": "Estrada Cristóvão Machado de Campos, 2340 (faixa 2374-2514 no Maps) - Vargem Grande, Florianópolis - SC, 88052-600",
+   "fonte": "Gemini (ficha do Google Maps (Igreja Santa Cruz - Paróquia Nossa Senhora de Guadalupe)) · número achado no OpenStreetMap: Paróquia Nossa Senhora de Guadalupe, 2340, Estrada Cristóvão Machado de Campos, Vargem Gra",
+   "codigo": "FNO10",
+   "ref": {
+    "lat": -27.46723,
+    "lng": -48.44905,
+    "posicao": "bairro"
+   }
+  },
   "ingleses|Santos Arcanjos|Capivari de Cima": {
    "lat": -27.457774,
    "lng": -48.40877,
@@ -203,6 +216,20 @@
     "posicao": "localidade"
    },
    "cnefe": "Capela, Servidao Caminho Da Cruz"
+  },
+  "sao-jose-e-santa-rita-de-cassia|Nossa Senhora da Rosa Mística|Rua Pref. Gasparino Dutra": {
+   "lat": -27.586143,
+   "lng": -48.599199,
+   "posicao": "cnefe",
+   "endereco": "Rua Prefeito Gasparino Dutra, 249 - Jardim Atlântico, Florianópolis - SC, 88095-665",
+   "fonte": "Gemini (ficha do Google Maps (Capela N. S. Rosa Mística)) · confirmada no Censo 2022: IGREJA, RUA PREFEITO GASPARINO DUTRA 249",
+   "codigo": "FCO01",
+   "ref": {
+    "lat": -27.572169,
+    "lng": -48.592066,
+    "posicao": "aprox"
+   },
+   "cnefe": "Igreja, Rua Prefeito Gasparino Dutra, 249"
   },
   "de-sao-jose|Ir. de Nosso Senhor Bom Jesus dos Passos|Centro": {
    "lat": -27.623913,
@@ -258,6 +285,74 @@
     "posicao": "aprox"
    },
    "cnefe": "Igreja Catolica, Rua Doutor Tancredo Neves"
+  },
+  "sao-joao-batista-biguacu|São Cristóvão|Canudos": {
+   "lat": -27.414569,
+   "lng": -48.75773,
+   "posicao": "cnefe",
+   "endereco": "Rua Geral dos Canudos, s/n - Canudos, Biguaçu - SC, 88160-000",
+   "fonte": "Gemini (ficha do Google Maps (Capela São Cristóvão - Canudos) / liriocatolico.com.br) · confirmada no Censo 2022: IGREJA, ESTRADA GERAL DE CANUDOS 0",
+   "codigo": "BIG08",
+   "ref": {
+    "lat": -27.4334,
+    "lng": -48.7532,
+    "posicao": "localidade"
+   },
+   "cnefe": "Igreja, Estrada Geral De Canudos"
+  },
+  "sao-joao-batista-biguacu|São José|Amâncio": {
+   "lat": -27.368688,
+   "lng": -48.773938,
+   "posicao": "pluscode",
+   "endereco": "J6JG+GC - Sorocaba do Sul (Amâncio), Biguaçu - SC, 88160-000",
+   "fonte": "Gemini (ficha do Google Maps (Igreja São José - Amancio)) · Plus Code J6JG+GC (Google Maps, via Gemini)",
+   "codigo": "BIG09",
+   "ref": {
+    "lat": -27.3622,
+    "lng": -48.7666,
+    "posicao": "localidade"
+   }
+  },
+  "sao-joao-batista-biguacu|São Sebastião|Fundos": {
+   "lat": -27.51642,
+   "lng": -48.653856,
+   "posicao": "cnefe",
+   "endereco": "R. Homero de Miranda Gomes, 119 - Fundos, Biguaçu - SC, 88160-000",
+   "fonte": "Gemini (ficha do Google Maps (Igreja São Sebastião - Fundos)) · confirmada no Censo 2022: IGREJA CATOLINA DOS FUNDOS, RUA HOMERO DE MIRANDA GOMES 0",
+   "codigo": "BIG11",
+   "ref": {
+    "lat": -27.5161,
+    "lng": -48.658,
+    "posicao": "localidade"
+   },
+   "cnefe": "Igreja Catolina Dos Fundos, Rua Homero De Miranda Gomes"
+  },
+  "sao-joao-evangelista|Senhor Bom Jesus|Fazenda de Dentro": {
+   "lat": -27.412702,
+   "lng": -48.718512,
+   "posicao": "cnefe",
+   "endereco": "Estrada Geral de Fazenda de Dentro, s/n - Fazenda de Dentro, Biguaçu - SC, 88160-000",
+   "fonte": "Gemini (ficha do Google Maps (Igreja da Fazenda de Dentro) / bigua.sc.gov.br) · confirmada no Censo 2022: IGREJA CATOLICA, ESTRADA FAZENDA DE DENTRO 0",
+   "codigo": "BIG16",
+   "ref": {
+    "lat": -27.4115,
+    "lng": -48.7186,
+    "posicao": "localidade"
+   },
+   "cnefe": "Igreja Catolica, Estrada Fazenda De Dentro"
+  },
+  "sao-joao-evangelista|São José|Amâncio": {
+   "lat": -27.368688,
+   "lng": -48.773938,
+   "posicao": "pluscode",
+   "endereco": "J6JG+GC - Sorocaba do Sul (Amâncio), Biguaçu - SC, 88160-000",
+   "fonte": "Gemini (ficha do Google Maps (Igreja São José - Amancio)) · Plus Code J6JG+GC (Google Maps, via Gemini)",
+   "codigo": "BIG18",
+   "ref": {
+    "lat": -27.3662,
+    "lng": -48.7666,
+    "posicao": "localidade"
+   }
   },
   "nossa-senhora-do-rosario|Santa Teresinha do Menino Jesus|Guarda do Embaú": {
    "lat": -27.900974,
@@ -352,17 +447,18 @@
    }
   },
   "sao-judas-tadeu-e-sao-joao-batista|Nossa Senhora do Rosário|Brejarú": {
-   "lat": -27.62324,
-   "lng": -48.664077,
-   "posicao": "rua_google",
+   "lat": -27.620331,
+   "lng": -48.665513,
+   "posicao": "cnefe",
    "endereco": "Rua Valdemar Vieira / R. Pascoal Mazzilli, s/n - Jardim Eldorado / Brejarú, Palhoça - SC, ?",
-   "fonte": "Gemini (ficha do Google Maps (Capela Nossa Senhora do Rosario)) · rua confirmada no OpenStreetMap: Rua Valdemar Vieira",
+   "fonte": "Gemini (ficha do Google Maps (Capela Nossa Senhora do Rosario)) · confirmada no Censo 2022: IGREJA BREJARU, RUA VALDEMAR VIEIRA 1414",
    "codigo": "PAL32",
    "ref": {
     "lat": -27.6144,
     "lng": -48.6644,
     "posicao": "localidade"
-   }
+   },
+   "cnefe": "Igreja Brejaru, Rua Valdemar Vieira, 1414"
   },
   "senhor-bom-jesus-de-nazare|Sagrado Coração de Jesus|(Bocão) São Sebastião": {
    "lat": -27.636652,
@@ -418,6 +514,332 @@
     "posicao": "aprox"
    },
    "cnefe": "Igreja Catolica, Rua Vereador Paulo Sell"
+  },
+  "santo-amaro|São Pedro|Calemba": {
+   "lat": -27.671719,
+   "lng": -48.752534,
+   "posicao": "cnefe",
+   "endereco": "R. Santa Cruz - Calemba, Santo Amaro da Imperatriz - SC, 88140-000",
+   "fonte": "Gemini (ficha do Google Maps (Igreja Católica da Comunidade de Calemba)) · confirmada no Censo 2022: IGREJA CALEMBA, RUA SANTA CRUZ 0",
+   "codigo": "SAM21",
+   "ref": {
+    "lat": -27.6698,
+    "lng": -48.7483,
+    "posicao": "localidade"
+   },
+   "cnefe": "Igreja Calemba, Rua Santa Cruz"
+  },
+  "santana|Nossa Senhora de Fátima|Cobre": {
+   "lat": -27.248882,
+   "lng": -48.765747,
+   "posicao": "rua_google",
+   "endereco": "R. dos Tucanos, s/n - Cobre, Canelinha - SC, 88230-000",
+   "fonte": "Gemini (ficha do Google Maps (Comunidade Nossa Senhora de Fátima)) · rua confirmada no OpenStreetMap: Rua dos Tucanos",
+   "codigo": "TIJ03",
+   "ref": {
+    "lat": -27.2546,
+    "lng": -48.7644,
+    "posicao": "localidade"
+   }
+  },
+  "sao-joao-batista-2|Divino Espírito Santo|Carmelo": {
+   "lat": -27.262869,
+   "lng": -48.868749,
+   "posicao": "cnefe",
+   "endereco": "R. Antônio Luiz Tamanini, s/n - Carmelo, São João Batista - SC, 88240-000",
+   "fonte": "Gemini (ficha do Google Maps (Igreja Divino Espírito Santo)) · confirmada no Censo 2022: IGREJA CATOLICA, RUA ANTONIO LUIZ TAMANINI 0",
+   "codigo": "TIJ05",
+   "ref": {
+    "lat": -27.2665,
+    "lng": -48.8637,
+    "posicao": "localidade"
+   },
+   "cnefe": "Igreja Catolica, Rua Antonio Luiz Tamanini"
+  },
+  "sao-joao-batista-2|Nossa Senhora de Fátima|Ribanceira do Sul": {
+   "lat": -27.275657,
+   "lng": -48.83122,
+   "posicao": "rua_google",
+   "endereco": "R. José Antônio Soares, 3472 - Ribanceira do Sul, São João Batista - SC, 88240-000",
+   "fonte": "Gemini (ficha do Google Maps (Capela Nossa Sra. de Fátima - Ribanceira do Sul)) · rua confirmada no OpenStreetMap: Rua José Antônio Soares",
+   "codigo": "TIJ06",
+   "ref": {
+    "lat": -27.2748,
+    "lng": -48.8162,
+    "posicao": "localidade"
+   }
+  },
+  "sao-sebastiao-3|Espírito Santo|Lar Nossa Senhora da Paz": {
+   "lat": -27.244491,
+   "lng": -48.635809,
+   "posicao": "rua_google",
+   "endereco": "Rua Cel. Buchelle, 748 (Rua Marechal Deodoro, 55 - Lar Santa Maria da Paz) - Centro, Tijucas - SC, 88200-184",
+   "fonte": "Gemini (ficha do Google Maps (Capela Espírito Santo)) · rua confirmada no OpenStreetMap: Rua Coronel Büchelle",
+   "codigo": "TIJ10",
+   "ref": {
+    "lat": -27.233437,
+    "lng": -48.629145,
+    "posicao": "aprox"
+   }
+  },
+  "sao-sebastiao-3|Santa Cruz|Hospital São José": {
+   "lat": -27.240971,
+   "lng": -48.634125,
+   "posicao": "endereco_google",
+   "endereco": "Rua Marechal Deodoro, 02 (Hospital São José) - Centro, Tijucas - SC, 88200-000",
+   "fonte": "Gemini (ficha do Google Maps (Hospital São José)) · lugar achado no OpenStreetMap: Hospital São José, Rua Marechal Deodoro da Fonseca, Centro, Tijucas, Santa Catarina, Regiã",
+   "codigo": "TIJ29",
+   "ref": {
+    "lat": -27.2445,
+    "lng": -48.6358,
+    "posicao": "rua_google"
+   }
+  },
+  "sao-sebastiao-3|Santa Teresinha|Bairro Universitário": {
+   "lat": -27.236068,
+   "lng": -48.644873,
+   "posicao": "cnefe",
+   "endereco": "Av. Hercílio Luz, 1478 - Universitário, Tijucas - SC, 88200-000",
+   "fonte": "Gemini (ficha do Google Maps (Capela Santa Teresinha)) · confirmada no Censo 2022: CAPELA SANTA TEREZINHA, AVENIDA HERCILIO LUZ 0",
+   "codigo": "TIJ13",
+   "ref": {
+    "lat": -27.252388,
+    "lng": -48.630983,
+    "posicao": "aprox"
+   },
+   "cnefe": "Capela Santa Terezinha, Avenida Hercilio Luz"
+  },
+  "sao-sebastiao-3|São Brás|XV de Novembro": {
+   "lat": -27.244696,
+   "lng": -48.648914,
+   "posicao": "rua_google",
+   "endereco": "R. José Laus, 95 - XV de Novembro, Tijucas - SC, 88200-000",
+   "fonte": "Gemini (ficha do Google Maps (Igreja de São Brás)) · rua confirmada no OpenStreetMap: Rua José Laus",
+   "codigo": "TIJ15",
+   "ref": {
+    "lat": -27.2451,
+    "lng": -48.6444,
+    "posicao": "localidade"
+   }
+  },
+  "nossa-senhora-da-imaculada-conceicao-2|Divino Espírito Santo|Sertãozinho": {
+   "lat": -27.166182,
+   "lng": -48.522166,
+   "posicao": "cnefe",
+   "endereco": "R. Butiá, 363 - Sertãozinho, Bombinhas - SC, 88215-000",
+   "fonte": "Gemini (ficha do Google Maps (Capela Divino Espírito Santo)) · confirmada no Censo 2022: IGREJA, RUA BUTIA 363",
+   "codigo": "ITP01",
+   "ref": {
+    "lat": -27.1677,
+    "lng": -48.5234,
+    "posicao": "localidade"
+   },
+   "cnefe": "Igreja, Rua Butia, 363"
+  },
+  "santo-antonio-2|Sagrada Família|Alto São Bento": {
+   "lat": -27.084118,
+   "lng": -48.620811,
+   "posicao": "rua_google",
+   "endereco": "Rua 810 B, 276 (Rua 806 A / Alto São Bento) - Alto São Bento, Itapema - SC, 88220-000",
+   "fonte": "Gemini (ficha do Google Maps (Comunidade Sagrada Família) / Instagram (@igrejasagradafamiliaitapema)) · rua confirmada no OpenStreetMap: Rua 810 B",
+   "codigo": "ITP03",
+   "ref": {
+    "lat": -27.0842,
+    "lng": -48.6169,
+    "posicao": "localidade"
+   }
+  },
+  "santo-antonio-2|São Miguel|Estaleirinho": {
+   "lat": -27.057944,
+   "lng": -48.597183,
+   "posicao": "rua_google",
+   "endereco": "Av. Rodesindo Pavan (Interpraias), s/n - Estaleirinho, Balneário Camboriú / Itapema - SC, 88340-500",
+   "fonte": "Gemini (ficha do Google Maps (Igreja São Miguel)) · rua confirmada no OpenStreetMap: Avenida Rodesindo Pavan",
+   "codigo": "ITP04",
+   "ref": {
+    "lat": -27.08455,
+    "lng": -48.608641,
+    "posicao": "aprox"
+   }
+  },
+  "divino-espirito-santo|Sagrada Família|Rio Pequeno": {
+   "lat": -27.037801,
+   "lng": -48.633735,
+   "posicao": "cnefe",
+   "endereco": "R. Rio Negro, 309 - Bairro Rio Pequeno, Camboriú - SC, 88340-000",
+   "fonte": "Gemini (ficha do Google Maps (Igreja Católica Sagrada Família)) · confirmada no Censo 2022: IGREJA CATOLICA, RUA RIO NEGRO 309",
+   "codigo": "CAM02",
+   "ref": {
+    "lat": -27.0339,
+    "lng": -48.6371,
+    "posicao": "localidade"
+   },
+   "cnefe": "Igreja Catolica, Rua Rio Negro, 309"
+  },
+  "nossa-senhora-aparecida|São Francisco de Assis|(Barranco) São Francisco de Assis": {
+   "lat": -27.019401,
+   "lng": -48.635988,
+   "posicao": "cnefe",
+   "endereco": "Rua São João, 92 (R. São Francisco de Assis) - São Francisco de Assis (Barranco), Camboriú - SC, 88340-704",
+   "fonte": "Gemini (ficha do Google Maps (Igreja São Francisco de Assis)) · confirmada no Censo 2022: IGREJA, RUA SAO JOAO 0",
+   "codigo": "CAM08",
+   "ref": {
+    "lat": -27.015652,
+    "lng": -48.628432,
+    "posicao": "aprox"
+   },
+   "cnefe": "Igreja, Rua Sao Joao"
+  },
+  "senhor-bom-jesus|Santa Paulina|Jardim Bela Vista": {
+   "lat": -27.006186,
+   "lng": -48.660896,
+   "posicao": "rua_google",
+   "endereco": "R. Tereza Evangelista Gonçalves, 730 - Tabuleiro (Monte Alegre), Camboriú - SC, 88348-122",
+   "fonte": "Gemini (ficha do Google Maps (Comunidade Santa Paulina)) · rua confirmada no OpenStreetMap: Rua Tereza Evangelista Gonçalves",
+   "codigo": "CAM11",
+   "ref": {
+    "lat": -26.993074,
+    "lng": -48.656893,
+    "posicao": "aprox"
+   }
+  },
+  "sao-cristovao-cordeiros|Santa Paulina|Lot. Portal I": {
+   "lat": -26.888175,
+   "lng": -48.735072,
+   "posicao": "cnefe",
+   "endereco": "R. Antônio Notari, s/n - Espinheiros (Lot. Portal I), Itajaí - SC, 88317-160",
+   "fonte": "Gemini (ficha do Google Maps (Capela Santa Paulina)) · confirmada no Censo 2022: COMUNIDADE MADRE PAULINA, RUA ANTONIO NOTARI 0",
+   "codigo": "ITJ02",
+   "ref": {
+    "lat": -26.889237,
+    "lng": -48.690974,
+    "posicao": "aprox"
+   },
+   "cnefe": "Comunidade Madre Paulina, Rua Antonio Notari"
+  },
+  "sao-cristovao-cordeiros|Santa Regina (L. Sta. Regina)|Espinheiros": {
+   "lat": -26.882121,
+   "lng": -48.745982,
+   "posicao": "cnefe",
+   "endereco": "Av. Marcos Aurélio Seara, s/n - Espinheiros (Lot. Santa Regina), Itajaí - SC, ?",
+   "fonte": "Gemini (ficha do Google Maps (Comunidade Santa Regina)) · confirmada no Censo 2022: IGREJA PALAVRA DE VIDA, RUA MARCOS AURELIO SEARA 316",
+   "codigo": "ITJ03",
+   "ref": {
+    "lat": -26.8975,
+    "lng": -48.7393,
+    "posicao": "localidade"
+   },
+   "cnefe": "Igreja Palavra De Vida, Rua Marcos Aurelio Seara, 316"
+  },
+  "sao-cristovao-cordeiros|São José|Jardim Progresso": {
+   "lat": -26.878894,
+   "lng": -48.696823,
+   "posicao": "rua_google",
+   "endereco": "Rua Luiz José Medeiros, s/n - Cordeiros (Jardim Progresso), Itajaí - SC, 88311-120",
+   "fonte": "Gemini (Facebook (Comunidade São José - Paróquia São Cristóvão)) · rua confirmada no OpenStreetMap: Rua Luiz José Medeiros",
+   "codigo": "ITJ04",
+   "ref": {
+    "lat": -26.8812,
+    "lng": -48.6945,
+    "posicao": "localidade"
+   }
+  },
+  "sao-joao-bosco|Santa Teresinha|Ressacada": {
+   "lat": -26.932205,
+   "lng": -48.686223,
+   "posicao": "endereco_google",
+   "endereco": "R. Olga Gern Pereira, 25 - Carvalho (Ressacada), Itajaí - SC, 88307-630",
+   "fonte": "Gemini (ficha do Google Maps (Igreja Santa Teresinha)) · número achado no OpenStreetMap: 25, Rua Olga Gern Pereira, Santa Terezinha, Carvalho, Ressacada, Itajaí, Santa Catarina, R",
+   "codigo": "ITJ08",
+   "ref": {
+    "lat": -26.9268,
+    "lng": -48.6754,
+    "posicao": "localidade"
+   }
+  },
+  "sao-pedro-apostolo|São Roque|Arraial dos Cunha": {
+   "lat": -26.908305,
+   "lng": -48.750858,
+   "posicao": "cnefe",
+   "endereco": "R. Domingos Rampelotti, 3350-4284 - São Roque (Arraial dos Cunhas), Itajaí - SC, 88352-501",
+   "fonte": "Gemini (ficha do Google Maps (Capela de São Roque)) · confirmada no Censo 2022: IGREJA, RUA DOMINGOS RAMPELOTTI 0",
+   "codigo": "ITJ12",
+   "ref": {
+    "lat": -26.935585,
+    "lng": -48.719041,
+    "posicao": "aprox"
+   },
+   "cnefe": "Igreja, Rua Domingos Rampelotti"
+  },
+  "sao-pedro-apostolo|São Sebastião|Laranjeiras": {
+   "lat": -26.968938,
+   "lng": -48.808584,
+   "posicao": "cnefe",
+   "endereco": "R. Vergílio Cadore, 4205 - Laranjeiras, Itajaí - SC, 88318-998",
+   "fonte": "Gemini (ficha do Google Maps (Igrejinha azul - Capela São Sebastião)) · confirmada no Censo 2022: IGREJA DE SAO SEBASTIAO, RUA VERGILIO CADORE 0",
+   "codigo": "ITJ13",
+   "ref": {
+    "lat": -26.9858,
+    "lng": -48.8216,
+    "posicao": "localidade"
+   },
+   "cnefe": "Igreja De Sao Sebastiao, Rua Vergilio Cadore"
+  },
+  "sao-vicente-de-paulo|Divino Espírito Santo|Bambuzal": {
+   "lat": -26.895878,
+   "lng": -48.684011,
+   "posicao": "cnefe",
+   "endereco": "R. Osvaldo Becker, 101 - São Vicente (Bambuzal), Itajaí - SC, 88309-050",
+   "fonte": "Gemini (ficha do Google Maps (Igreja do Divino Espirito Santo)) · confirmada no Censo 2022: IGREJA, RUA OSVALDO BECKER 0",
+   "codigo": "ITJ14",
+   "ref": {
+    "lat": -26.8978,
+    "lng": -48.6848,
+    "posicao": "localidade"
+   },
+   "cnefe": "Igreja, Rua Osvaldo Becker"
+  },
+  "santa-teresinha-2|São Francisco de Assis|Ema II": {
+   "lat": -27.074105,
+   "lng": -48.907719,
+   "posicao": "cnefe",
+   "endereco": "R. Guilherme Steffen, 1840-2096 - Steffen (Ema II), Brusque - SC, ?",
+   "fonte": "Gemini (ficha do Google Maps (Igreja São Francisco de Assis)) · confirmada no Censo 2022: IGREJA CATOLICA, RUA GUILHERME STEFFEN 0",
+   "codigo": "BRU07",
+   "ref": {
+    "lat": -27.068747,
+    "lng": -48.888624,
+    "posicao": "aprox"
+   },
+   "cnefe": "Igreja Catolica, Rua Guilherme Steffen"
+  },
+  "santa-teresinha-2|São João Paulo II|Lot. Cyro Gevaerd": {
+   "lat": -27.087394,
+   "lng": -48.870683,
+   "posicao": "cnefe",
+   "endereco": "R. Paulina Gervasi Benvenutti, s/n - Limeira (Lot. Cyro Gevaerd), Brusque - SC, ?",
+   "fonte": "Gemini (ficha do Google Maps (Igreja São João Paulo II)) · confirmada no Censo 2022: IGREJA SAO JOAO PAULO, RUA PAULINA GERVASI BENVENUTTI 183",
+   "codigo": "BRU09",
+   "ref": {
+    "lat": -27.087698,
+    "lng": -48.890462,
+    "posicao": "aprox"
+   },
+   "cnefe": "Igreja Sao Joao Paulo, Rua Paulina Gervasi Benvenutti, 183"
+  },
+  "sao-luis-gonzaga|Nossa Senhora de Lourdes|Alsácia/São Pedro": {
+   "lat": -27.072848,
+   "lng": -48.93616,
+   "posicao": "cnefe",
+   "endereco": "R. São Pedro, 1717 - São Pedro, Brusque - SC, 88351-400",
+   "fonte": "Gemini (ficha do Google Maps (Capela Nossa Senhora de Lourdes)) · confirmada no Censo 2022: IGREJA CATOLICA, RUA SAO PEDRO 1717",
+   "codigo": "BRU16",
+   "ref": {
+    "lat": -27.091303,
+    "lng": -48.914678,
+    "posicao": "aprox"
+   },
+   "cnefe": "Igreja Catolica, Rua Sao Pedro, 1717"
   }
  }
 }

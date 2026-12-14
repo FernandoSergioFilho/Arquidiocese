@@ -990,9 +990,10 @@
        "local": "Vargem Grande I",
        "ano": "1958",
        "matriz": false,
-       "lat": -27.46723,
-       "lng": -48.44905,
-       "posicao": "bairro",
+       "lat": -27.469209,
+       "lng": -48.444356,
+       "posicao": "endereco_google",
+       "endereco_google": "Estrada Cristóvão Machado de Campos, 2340 (faixa 2374-2514 no Maps) - Vargem Grande, Florianópolis - SC, 88052-600",
        "municipio": "Florianópolis"
       },
       {
@@ -1676,9 +1677,11 @@
        "local": "Rua Pref. Gasparino Dutra",
        "ano": "1995",
        "matriz": false,
-       "posicao": "aprox",
-       "lat": -27.572169,
-       "lng": -48.592066,
+       "posicao": "cnefe",
+       "lat": -27.586143,
+       "lng": -48.599199,
+       "endereco_google": "Rua Prefeito Gasparino Dutra, 249 - Jardim Atlântico, Florianópolis - SC, 88095-665",
+       "cnefe": "Igreja, Rua Prefeito Gasparino Dutra, 249",
        "municipio": "Florianópolis"
       }
      ],
@@ -2772,10 +2775,11 @@
        "local": "Canudos",
        "ano": "1991",
        "matriz": false,
-       "lat": -27.4334,
-       "lng": -48.7532,
-       "posicao": "localidade",
-       "local_osm": "Canudos (hamlet)",
+       "lat": -27.414569,
+       "lng": -48.75773,
+       "posicao": "cnefe",
+       "endereco_google": "Rua Geral dos Canudos, s/n - Canudos, Biguaçu - SC, 88160-000",
+       "cnefe": "Igreja, Estrada Geral De Canudos",
        "municipio": "Biguaçu"
       },
       {
@@ -2783,10 +2787,10 @@
        "local": "Amâncio",
        "ano": "1944",
        "matriz": false,
-       "lat": -27.3622,
-       "lng": -48.7666,
-       "posicao": "localidade",
-       "local_osm": "Amâncio (hamlet)",
+       "lat": -27.368688,
+       "lng": -48.773938,
+       "posicao": "pluscode",
+       "endereco_google": "J6JG+GC - Sorocaba do Sul (Amâncio), Biguaçu - SC, 88160-000",
        "municipio": "Biguaçu"
       },
       {
@@ -2837,10 +2841,11 @@
        "local": "Fundos",
        "ano": "1985",
        "matriz": false,
-       "lat": -27.5161,
-       "lng": -48.658,
-       "posicao": "localidade",
-       "local_osm": "Fundos (suburb)",
+       "lat": -27.51642,
+       "lng": -48.653856,
+       "posicao": "cnefe",
+       "endereco_google": "R. Homero de Miranda Gomes, 119 - Fundos, Biguaçu - SC, 88160-000",
+       "cnefe": "Igreja Catolina Dos Fundos, Rua Homero De Miranda Gomes",
        "municipio": "Biguaçu"
       },
       {
@@ -2995,10 +3000,11 @@
        "local": "Fazenda de Dentro",
        "ano": "1965",
        "matriz": false,
-       "lat": -27.4115,
-       "lng": -48.7186,
-       "posicao": "localidade",
-       "local_osm": "Fazenda de Dentro (hamlet)",
+       "lat": -27.412702,
+       "lng": -48.718512,
+       "posicao": "cnefe",
+       "endereco_google": "Estrada Geral de Fazenda de Dentro, s/n - Fazenda de Dentro, Biguaçu - SC, 88160-000",
+       "cnefe": "Igreja Catolica, Estrada Fazenda De Dentro",
        "municipio": "Biguaçu"
       },
       {
@@ -3029,10 +3035,10 @@
        "local": "Amâncio",
        "ano": "1944",
        "matriz": false,
-       "lat": -27.3662,
-       "lng": -48.7666,
-       "posicao": "localidade",
-       "local_osm": "Amâncio (hamlet)",
+       "lat": -27.368688,
+       "lng": -48.773938,
+       "posicao": "pluscode",
+       "endereco_google": "J6JG+GC - Sorocaba do Sul (Amâncio), Biguaçu - SC, 88160-000",
        "municipio": "Biguaçu"
       },
       {
@@ -3983,10 +3989,11 @@
        "local": "Brejarú",
        "ano": "1981",
        "matriz": false,
-       "lat": -27.6232,
-       "lng": -48.6641,
-       "posicao": "rua_google",
+       "lat": -27.620331,
+       "lng": -48.665513,
+       "posicao": "cnefe",
        "endereco_google": "Rua Valdemar Vieira / R. Pascoal Mazzilli, s/n - Jardim Eldorado / Brejarú, Palhoça - SC",
+       "cnefe": "Igreja Brejaru, Rua Valdemar Vieira, 1414",
        "municipio": "Palhoça"
       },
       {
@@ -4808,10 +4815,11 @@
        "local": "Calemba",
        "ano": "1994",
        "matriz": false,
-       "lat": -27.6698,
-       "lng": -48.7483,
-       "posicao": "localidade",
-       "local_osm": "Calemba (suburb)",
+       "lat": -27.671719,
+       "lng": -48.752534,
+       "posicao": "cnefe",
+       "endereco_google": "R. Santa Cruz - Calemba, Santo Amaro da Imperatriz - SC, 88140-000",
+       "cnefe": "Igreja Calemba, Rua Santa Cruz",
        "municipio": "Santo Amaro da Imperatriz"
       },
       {
@@ -5251,10 +5259,10 @@
        "local": "Cobre",
        "ano": "2018",
        "matriz": false,
-       "lat": -27.2546,
-       "lng": -48.7644,
-       "posicao": "localidade",
-       "local_osm": "Cobre (suburb)",
+       "lat": -27.2489,
+       "lng": -48.7657,
+       "posicao": "rua_google",
+       "endereco_google": "R. dos Tucanos, s/n - Cobre, Canelinha - SC, 88230-000",
        "municipio": "Canelinha"
       },
       {
@@ -5364,10 +5372,11 @@
        "local": "Carmelo",
        "ano": "2011",
        "matriz": false,
-       "lat": -27.2665,
-       "lng": -48.8637,
-       "posicao": "localidade",
-       "local_osm": "Carmelo de Dentro (suburb)",
+       "lat": -27.262869,
+       "lng": -48.868749,
+       "posicao": "cnefe",
+       "endereco_google": "R. Antônio Luiz Tamanini, s/n - Carmelo, São João Batista - SC, 88240-000",
+       "cnefe": "Igreja Catolica, Rua Antonio Luiz Tamanini",
        "municipio": "São João Batista"
       },
       {
@@ -5398,10 +5407,10 @@
        "local": "Ribanceira do Sul",
        "ano": "1975",
        "matriz": false,
-       "lat": -27.2748,
-       "lng": -48.8162,
-       "posicao": "localidade",
-       "local_osm": "Ribanceira do Sul (suburb)",
+       "lat": -27.2757,
+       "lng": -48.8312,
+       "posicao": "rua_google",
+       "endereco_google": "R. José Antônio Soares, 3472 - Ribanceira do Sul, São João Batista - SC, 88240-000",
        "municipio": "São João Batista"
       },
       {
@@ -5556,9 +5565,10 @@
        "local": "Lar Nossa Senhora da Paz",
        "ano": "1921",
        "matriz": false,
-       "posicao": "aprox",
-       "lat": -27.233437,
-       "lng": -48.629145,
+       "posicao": "rua_google",
+       "lat": -27.2445,
+       "lng": -48.6358,
+       "endereco_google": "Rua Cel. Buchelle, 748 (Rua Marechal Deodoro, 55 - Lar Santa Maria da Paz) - Centro, Tijucas - SC, 88200-184",
        "municipio": "Tijucas"
       },
       {
@@ -5567,8 +5577,8 @@
        "ano": "2013",
        "matriz": false,
        "posicao": "aprox",
-       "lat": -27.243505,
-       "lng": -48.622303,
+       "lat": -27.234911,
+       "lng": -48.629847,
        "municipio": "Tijucas"
       },
       {
@@ -5609,10 +5619,10 @@
        "local": "Hospital São José",
        "ano": "1942",
        "matriz": false,
-       "posicao": "rua_google",
-       "lat": -27.2445,
-       "lng": -48.6358,
-       "endereco_google": "R. Coronel Buchelle, s/n - Centro, Tijucas - SC, 88200-000",
+       "posicao": "endereco_google",
+       "lat": -27.240971,
+       "lng": -48.634125,
+       "endereco_google": "Rua Marechal Deodoro, 02 (Hospital São José) - Centro, Tijucas - SC, 88200-000",
        "municipio": "Tijucas"
       },
       {
@@ -5654,9 +5664,11 @@
        "local": "Bairro Universitário",
        "ano": "1995",
        "matriz": false,
-       "posicao": "aprox",
-       "lat": -27.252388,
-       "lng": -48.630983,
+       "posicao": "cnefe",
+       "lat": -27.236068,
+       "lng": -48.644873,
+       "endereco_google": "Av. Hercílio Luz, 1478 - Universitário, Tijucas - SC, 88200-000",
+       "cnefe": "Capela Santa Terezinha, Avenida Hercilio Luz",
        "municipio": "Tijucas"
       },
       {
@@ -5665,8 +5677,8 @@
        "ano": "1899",
        "matriz": false,
        "posicao": "aprox",
-       "lat": -27.247811,
-       "lng": -48.64319,
+       "lat": -27.249349,
+       "lng": -48.627825,
        "municipio": "Tijucas"
       },
       {
@@ -5674,10 +5686,10 @@
        "local": "XV de Novembro",
        "ano": "2014",
        "matriz": false,
-       "lat": -27.2451,
-       "lng": -48.6444,
-       "posicao": "localidade",
-       "local_osm": "XV de Novembro (suburb)",
+       "lat": -27.2447,
+       "lng": -48.6489,
+       "posicao": "rua_google",
+       "endereco_google": "R. José Laus, 95 - XV de Novembro, Tijucas - SC, 88200-000",
        "municipio": "Tijucas"
       },
       {
@@ -5708,8 +5720,8 @@
        "ano": "1998",
        "matriz": false,
        "posicao": "aprox",
-       "lat": -27.236098,
-       "lng": -48.642054,
+       "lat": -27.243684,
+       "lng": -48.642933,
        "municipio": "Tijucas"
       },
       {
@@ -6256,10 +6268,11 @@
        "local": "Sertãozinho",
        "ano": "2016",
        "matriz": false,
-       "lat": -27.1677,
-       "lng": -48.5234,
-       "posicao": "localidade",
-       "local_osm": "Sertãozinho (suburb)",
+       "lat": -27.166182,
+       "lng": -48.522166,
+       "posicao": "cnefe",
+       "endereco_google": "R. Butiá, 363 - Sertãozinho, Bombinhas - SC, 88215-000",
+       "cnefe": "Igreja, Rua Butia, 363",
        "municipio": "Bombinhas"
       },
       {
@@ -6433,10 +6446,10 @@
        "local": "Alto São Bento",
        "ano": "1991",
        "matriz": false,
-       "lat": -27.0842,
-       "lng": -48.6169,
-       "posicao": "localidade",
-       "local_osm": "Alto São Bento (suburb)",
+       "lat": -27.0841,
+       "lng": -48.6208,
+       "posicao": "rua_google",
+       "endereco_google": "Rua 810 B, 276 (Rua 806 A / Alto São Bento) - Alto São Bento, Itapema - SC, 88220-000",
        "municipio": "Itapema"
       },
       {
@@ -6455,9 +6468,10 @@
        "local": "Estaleirinho",
        "ano": "1952",
        "matriz": false,
-       "posicao": "aprox",
-       "lat": -27.08455,
-       "lng": -48.608641,
+       "posicao": "rua_google",
+       "lat": -27.0579,
+       "lng": -48.5972,
+       "endereco_google": "Av. Rodesindo Pavan (Interpraias), s/n - Estaleirinho, Balneário Camboriú / Itapema - SC, 88340-500",
        "municipio": "Itapema"
       }
      ],
@@ -6613,10 +6627,11 @@
        "local": "Rio Pequeno",
        "ano": "2016",
        "matriz": false,
-       "lat": -27.0339,
-       "lng": -48.6371,
-       "posicao": "localidade",
-       "local_osm": "Rio Pequeno (suburb)",
+       "lat": -27.037801,
+       "lng": -48.633735,
+       "posicao": "cnefe",
+       "endereco_google": "R. Rio Negro, 309 - Bairro Rio Pequeno, Camboriú - SC, 88340-000",
+       "cnefe": "Igreja Catolica, Rua Rio Negro, 309",
        "municipio": "Camboriú"
       },
       {
@@ -6737,8 +6752,8 @@
        "ano": "2010",
        "matriz": false,
        "posicao": "aprox",
-       "lat": -27.001652,
-       "lng": -48.621758,
+       "lat": -27.002389,
+       "lng": -48.62211,
        "municipio": "Balneário Camboriú"
       },
       {
@@ -6779,9 +6794,11 @@
        "local": "(Barranco) São Francisco de Assis",
        "ano": "1978",
        "matriz": false,
-       "posicao": "aprox",
-       "lat": -27.015652,
-       "lng": -48.628432,
+       "posicao": "cnefe",
+       "lat": -27.019401,
+       "lng": -48.635988,
+       "endereco_google": "Rua São João, 92 (R. São Francisco de Assis) - São Francisco de Assis (Barranco), Camboriú - SC, 88340-704",
+       "cnefe": "Igreja, Rua Sao Joao",
        "municipio": "Camboriú"
       },
       {
@@ -7108,10 +7125,11 @@
        "local": "Jardim Bela Vista",
        "ano": "2007",
        "matriz": false,
-       "posicao": "aprox",
-       "lat": -26.993074,
-       "lng": -48.656893,
-       "municipio": "Balneário Camboriú"
+       "posicao": "rua_google",
+       "lat": -27.0062,
+       "lng": -48.6609,
+       "endereco_google": "R. Tereza Evangelista Gonçalves, 730 - Tabuleiro (Monte Alegre), Camboriú - SC, 88348-122",
+       "municipio": "Camboriú"
       },
       {
        "nome": "São João Paulo II",
@@ -7422,9 +7440,11 @@
        "local": "Lot. Portal I",
        "ano": "2001",
        "matriz": false,
-       "posicao": "aprox",
-       "lat": -26.889237,
-       "lng": -48.690974,
+       "posicao": "cnefe",
+       "lat": -26.888175,
+       "lng": -48.735072,
+       "endereco_google": "R. Antônio Notari, s/n - Espinheiros (Lot. Portal I), Itajaí - SC, 88317-160",
+       "cnefe": "Comunidade Madre Paulina, Rua Antonio Notari",
        "municipio": "Itajaí"
       },
       {
@@ -7432,10 +7452,11 @@
        "local": "Espinheiros",
        "ano": "2011",
        "matriz": false,
-       "lat": -26.8975,
-       "lng": -48.7393,
-       "posicao": "localidade",
-       "local_osm": "Espinheiros (suburb)",
+       "lat": -26.882121,
+       "lng": -48.745982,
+       "posicao": "cnefe",
+       "endereco_google": "Av. Marcos Aurélio Seara, s/n - Espinheiros (Lot. Santa Regina), Itajaí - SC",
+       "cnefe": "Igreja Palavra De Vida, Rua Marcos Aurelio Seara, 316",
        "municipio": "Itajaí"
       },
       {
@@ -7478,10 +7499,10 @@
        "local": "Jardim Progresso",
        "ano": "1990",
        "matriz": false,
-       "lat": -26.8812,
-       "lng": -48.6945,
-       "posicao": "localidade",
-       "local_osm": "Jardim Progresso (quarter)",
+       "lat": -26.8789,
+       "lng": -48.6968,
+       "posicao": "rua_google",
+       "endereco_google": "Rua Luiz José Medeiros, s/n - Cordeiros (Jardim Progresso), Itajaí - SC, 88311-120",
        "municipio": "Itajaí"
       },
       {
@@ -7585,10 +7606,10 @@
        "local": "Ressacada",
        "ano": "2001",
        "matriz": false,
-       "lat": -26.9268,
-       "lng": -48.6754,
-       "posicao": "localidade",
-       "local_osm": "Ressacada (suburb)",
+       "lat": -26.932205,
+       "lng": -48.686223,
+       "posicao": "endereco_google",
+       "endereco_google": "R. Olga Gern Pereira, 25 - Carvalho (Ressacada), Itajaí - SC, 88307-630",
        "municipio": "Itajaí"
       },
       {
@@ -7756,9 +7777,11 @@
        "local": "Arraial dos Cunha",
        "ano": "1956",
        "matriz": false,
-       "posicao": "aprox",
-       "lat": -26.935585,
-       "lng": -48.719041,
+       "posicao": "cnefe",
+       "lat": -26.908305,
+       "lng": -48.750858,
+       "endereco_google": "R. Domingos Rampelotti, 3350-4284 - São Roque (Arraial dos Cunhas), Itajaí - SC, 88352-501",
+       "cnefe": "Igreja, Rua Domingos Rampelotti",
        "municipio": "Itajaí"
       },
       {
@@ -7766,10 +7789,11 @@
        "local": "Laranjeiras",
        "ano": "1907",
        "matriz": false,
-       "lat": -26.9858,
-       "lng": -48.8216,
-       "posicao": "localidade",
-       "local_osm": "Laranjeiras (suburb)",
+       "lat": -26.968938,
+       "lng": -48.808584,
+       "posicao": "cnefe",
+       "endereco_google": "R. Vergílio Cadore, 4205 - Laranjeiras, Itajaí - SC, 88318-998",
+       "cnefe": "Igreja De Sao Sebastiao, Rua Vergilio Cadore",
        "municipio": "Itajaí"
       }
      ],
@@ -7803,10 +7827,11 @@
        "local": "Bambuzal",
        "ano": "2005",
        "matriz": false,
-       "lat": -26.8978,
-       "lng": -48.6848,
-       "posicao": "localidade",
-       "local_osm": "Bambuzal (quarter)",
+       "lat": -26.895878,
+       "lng": -48.684011,
+       "posicao": "cnefe",
+       "endereco_google": "R. Osvaldo Becker, 101 - São Vicente (Bambuzal), Itajaí - SC, 88309-050",
+       "cnefe": "Igreja, Rua Osvaldo Becker",
        "municipio": "Itajaí"
       },
       {
@@ -8232,9 +8257,11 @@
        "local": "Ema II",
        "ano": "2006",
        "matriz": false,
-       "posicao": "aprox",
-       "lat": -27.068747,
-       "lng": -48.888624,
+       "posicao": "cnefe",
+       "lat": -27.074105,
+       "lng": -48.907719,
+       "endereco_google": "R. Guilherme Steffen, 1840-2096 - Steffen (Ema II), Brusque - SC",
+       "cnefe": "Igreja Catolica, Rua Guilherme Steffen",
        "municipio": "Brusque"
       },
       {
@@ -8243,8 +8270,8 @@
        "ano": "2016",
        "matriz": false,
        "posicao": "aprox",
-       "lat": -27.078815,
-       "lng": -48.881782,
+       "lat": -27.070221,
+       "lng": -48.889326,
        "municipio": "Brusque"
       },
       {
@@ -8252,9 +8279,11 @@
        "local": "Lot. Cyro Gevaerd",
        "ano": "2011",
        "matriz": false,
-       "posicao": "aprox",
-       "lat": -27.087698,
-       "lng": -48.890462,
+       "posicao": "cnefe",
+       "lat": -27.087394,
+       "lng": -48.870683,
+       "endereco_google": "R. Paulina Gervasi Benvenutti, s/n - Limeira (Lot. Cyro Gevaerd), Brusque - SC",
+       "cnefe": "Igreja Sao Joao Paulo, Rua Paulina Gervasi Benvenutti, 183",
        "municipio": "Brusque"
       },
       {
@@ -8263,8 +8292,8 @@
        "ano": "2018",
        "matriz": false,
        "posicao": "aprox",
-       "lat": -27.083121,
-       "lng": -48.902669,
+       "lat": -27.084659,
+       "lng": -48.887304,
        "municipio": "Brusque"
       },
       {
@@ -8273,8 +8302,8 @@
        "ano": "1999",
        "matriz": false,
        "posicao": "aprox",
-       "lat": -27.071408,
-       "lng": -48.901533,
+       "lat": -27.078994,
+       "lng": -48.902412,
        "municipio": "Brusque"
       },
       {
@@ -8569,9 +8598,11 @@
        "local": "Alsácia/São Pedro",
        "ano": "1975",
        "matriz": false,
-       "posicao": "aprox",
-       "lat": -27.091303,
-       "lng": -48.914678,
+       "posicao": "cnefe",
+       "lat": -27.072848,
+       "lng": -48.93616,
+       "endereco_google": "R. São Pedro, 1717 - São Pedro, Brusque - SC, 88351-400",
+       "cnefe": "Igreja Catolica, Rua Sao Pedro, 1717",
        "municipio": "Brusque"
       },
       {
@@ -8646,8 +8677,8 @@
        "ano": "1945",
        "matriz": false,
        "posicao": "aprox",
-       "lat": -27.105303,
-       "lng": -48.921352,
+       "lat": -27.09204,
+       "lng": -48.91503,
        "municipio": "Brusque"
       }
      ],

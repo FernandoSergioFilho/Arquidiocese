@@ -1,4 +1,4 @@
-{"entradas": 511, "sem_paroquia": 7, "sem_comunidade": 64, "ambigua": 2, "ja_exata": 138, "sem_rua": 104, "rua_nao_confirmada": 151, "longe": 6, "aceita_cnefe": 25, "aceita_rua": 14}
+{"entradas": 511, "sem_paroquia": 7, "sem_comunidade": 64, "ambigua": 2, "ja_exata": 139, "sem_rua": 104, "rua_nao_confirmada": 150, "longe": 6, "aceita_cnefe": 25, "aceita_rua": 14}
 
 == Divergências com posições já exatas (só para conferir; nada mudou):
   sao-francisco-de-assis|Santa Catarina|Guarda do Cubatão | mapa (osm) x lista: 2.6 km | R. Jacob Villain Filho, s/n - Guarda do Cubatão, Palhoça - SC, 88140-000
@@ -11,9 +11,7 @@
   sagrados-coracoes|Senhor Bom Jesus|Potecas | mapa (osm) x lista: 1.7 km | R. Kiliano Hames, 2652-2830 - Potecas, São José - SC, 88119-008
   trindade|Santíssima Trindade|Trindade | mapa (osm) x lista: 10.5 km | Praça Santos Dumont, 94 - Trindade, Florianópolis - SC, 88036-680
   sao-sebastiao-3|Nossa Senhora de Fátima|Areias | mapa (osm) x lista: 2.2 km | R. Lauro Müller / Estrada Geral Areias - Areias, Tijucas - SC, 88200-000
-  santana|Santo Inácio|Moura | mapa (osm) x lista: 3.0 km | Estrada Geral Moura - Moura, Canelinha - SC, 88230-000
   santa-catarina|Nossa Senhora do Carmo|Tomaz Coelho | mapa (cnefe) x lista: 1.5 km | R. Alberto Klabunde, s/n - Tomás Coelho, Brusque - SC, 88358-587
-  divino-espirito-santo|São João Batista|Rio Pequeno | mapa (osm) x lista: 3.0 km | Av. Rio Amazonas, 3349 - Rio Pequeno, Camboriú - SC, 88340-000
 
 == Detalhe:
   rua não confirmada: senhor-bom-jesus-de-nazare|Santa Luzia|Fazenda Pedra Branca | R. João Bernardino da Rosa - Fazenda Pedra Branca, Palhoça - SC
@@ -35,7 +33,7 @@
   sem comunidade: sao-sebastiao-palhoca | Igreja Santa Teresinha do Menino Jesus | Vale Verde / Caminho Novo, Palhoça - SC
   rua não confirmada: nossa-senhora-do-rosario|Santo Antônio e Santa Cruz|Praia de Fora | R. Davino José Campos, 96-254 - Praia de Fora, Palhoça - SC
   longe da matriz (14.1 km): nossa-senhora-do-rosario|Santa Teresinha do Menino Jesus|Guarda do Embaú | R. Manoel Alfredo dos Santos - Guarda do Embaú, Palhoça - SC, 88139-464
-  rua não confirmada: nossa-senhora-do-rosario|São Francisco de Assis|Ponta dos Papagaios | R. 200 - Ponta do Papagaio, Palhoça - SC, 88139-000
+  longe da matriz (8.2 km): nossa-senhora-do-rosario|São Francisco de Assis|Ponta dos Papagaios | R. 200 - Ponta do Papagaio, Palhoça - SC, 88139-000
   rua não confirmada: sagrado-coracao-de-jesus-4|São Sebastião|Gamboa | Estrada Geral Gamboa, s/n - Gamboa, Paulo Lopes / Garopaba - SC, 88490-000
   rua não confirmada: sagrado-coracao-de-jesus-4|São Sebastião|Sorocaba | R. Amadeu Antônio Moisés - Sorocaba, Paulo Lopes - SC, 88490-000
   rua não confirmada: sagrado-coracao-de-jesus-4|Santa Paulina|Freitas | Rua Geral Freitas (Rod. Gov. Mário Covas), s/n - Freitas, Paulo Lopes - SC, 88490-000
@@ -137,7 +135,7 @@
   rua não confirmada: sao-sebastiao-3|Santa Rita de Cássia|Sul do Rio | Estrada Geral Sul do Rio - Sul do Rio, Tijucas - SC, 88200-000
   sem comunidade: sao-sebastiao-3 | Capela Santa Teresinha do Menino Jesus | Av. Hercílio Luz, 1478 - Universitário, Tijucas - SC, 88200-000
   rua não confirmada: sao-sebastiao-3|São João Batista|Centro do Itinga | Estrada Geral Centro do Itinga - Centro do Itinga, Tijucas - SC, 88200-000
-  longe da localidade (4.4 km): santana|Imaculada Conceição|Moura | Estrada Geral Moura - Moura, Canelinha - SC, 88230-000
+  rua não confirmada: santana|Imaculada Conceição|Moura | Estrada Geral Moura - Moura, Canelinha - SC, 88230-000
   rua não confirmada: santana|Nossa Senhora Aparecida|Papagaios | Estrada Geral Papagaios - Papagaios, Canelinha - SC, 88230-000
   rua não confirmada: santana|São João Batista|Vila Nova - Moura | Estrada Geral Vila Nova - Vila Nova / Moura, Canelinha - SC, 88230-000
   rua não confirmada: santana|Nossa Senhora de Fátima|Cobre | Estrada Geral Cobre - Cobre, Canelinha - SC, 88230-000

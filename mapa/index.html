@@ -743,6 +743,8 @@ aside h3{font:500 16px var(--font);color:var(--fg);margin:22px -24px 6px;padding
 .vig-mz .pin span,.hide-pinlbl .vig-mz .pin span,.apagado.vig-mz .pin span{display:inline;font-weight:700}
 .vig-mz .pin svg{transform:scale(1.25);transform-origin:bottom center}
 .vig-mz .pin span::after{content:'Vigário Forâneo';display:block;width:max-content;margin-top:3px;padding:2px 8px;border-radius:10px;background:var(--accent);color:var(--accent-ink);font:600 11px var(--font);text-shadow:none}
+.vig-geral .pin span::after{content:attr(data-vig)}
+.vig-longe .vig-geral .pin span{display:none!important}
 .lista-vig{color:var(--accent)!important;font-weight:600}
 .apagado .pin span{display:none}
 .sel .pin svg{transform:scale(1.3);transform-origin:bottom center}
@@ -990,7 +992,9 @@ function ativoIgreja(c){
   return true;
 }
 // Paróquia do Vigário Forâneo da forania selecionada (destacada no mapa)
+// na forania selecionada: a paróquia do vigário (todas as igrejas dela); na visão geral das foranias: só as matrizes dos 13 vigários
 const paroquiaVigario = () => sel?.tipo === 'forania' && forania[sel.id].vigario ? forania[sel.id].vigario.paroquia : null;
+const vigariosGerais = () => !sel && modo === 'forania' ? new Set(H.foranias.filter(f => f.vigario).map(f => f.vigario.paroquia)) : null;
 const corPino = c => modo === 'forania' ? CORES_FORANIA[c.paroquia.forania] : cor(c.paroquia.id);
 function criaMarcador(c){
   const m = L.marker(c.pos, {
@@ -1002,13 +1006,13 @@ function criaMarcador(c){
 }
 function atualizaIgrejas(){
   const z = map.getZoom(), b = map.getBounds().pad(.15);
-  const foco = sel && sel.tipo !== 'forania', pv = paroquiaVigario();
+  const foco = sel && sel.tipo !== 'forania', pv = paroquiaVigario(), vg = vigariosGerais();
   const quer = new Set();
   for (const c of igrejas){
     if (!c.pos || !b.contains(c.pos)) continue;
     const at = ativoIgreja(c);
     const visivelPorZoom = GRANDE(c.tipo) ? z >= 9 : c.tipo === 'igreja' ? z >= 11.5 : z >= 12.5;
-    if ((foco && at) || c.paroquia.id === pv || (visivelPorZoom && (at || z >= 12.5))) quer.add(c.id);
+    if ((foco && at) || c.paroquia.id === pv || (vg && c.matriz && vg.has(c.paroquia.id)) || (visivelPorZoom && (at || z >= 12.5))) quer.add(c.id);
   }
   for (const id in marcador) if (!quer.has(id) && camadaIgrejas.hasLayer(marcador[id])) camadaIgrejas.removeLayer(marcador[id]);
   for (const id of quer){
@@ -1020,13 +1024,17 @@ function atualizaIgrejas(){
     e.classList.toggle('destaque', !!(foco && at));
     e.classList.toggle('sel', sel?.tipo === 'igreja' && sel.id === id);
     e.classList.toggle('foco', id === focoId);
-    const vig = c.paroquia.id === pv;
+    const vigG = !!(vg && c.matriz && vg.has(c.paroquia.id));
+    const vig = c.paroquia.id === pv || vigG;
     e.classList.toggle('vig', vig);
     e.classList.toggle('vig-mz', vig && c.matriz);
+    e.classList.toggle('vig-geral', vigG);
     e.classList.toggle('nao-vig', !!pv && at && !vig);
+    if (vigG) e.querySelector('.pin span').dataset.vig = 'Vigário: ' + forania[c.paroquia.forania].vigario.nome;
     m.setZIndexOffset(id === focoId ? 5000 : vig ? (c.matriz ? 4000 : 3000) : at ? (GRANDE(c.tipo) ? 2000 : 1000) : 0);
   }
   document.getElementById('map').classList.toggle('hide-pinlbl', z < 14);
+  document.getElementById('map').classList.toggle('vig-longe', z < 10.5);  // visão geral: rótulos dos vigários só de perto
 }
 let agendado = 0;
 const atualizaTudo = () => { cancelAnimationFrame(agendado); agendado = requestAnimationFrame(() => { atualizaRotulos(); atualizaIgrejas(); }); };

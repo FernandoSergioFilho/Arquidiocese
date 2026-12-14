@@ -235,7 +235,7 @@ def main():
     for k, v in aceitas.items():
         por_ponto.setdefault((v["lat"], v["lng"]), []).append(k)
     for ks in por_ponto.values():
-        if len(ks) < 2:
+        if len(ks) < 2 or len({tuple(k.split("|")[1:]) for k in ks}) == 1:  # a mesma capela listada por duas paróquias pode dividir o ponto
             continue
         fica = [k for k in ks if aceitas[k].get("cnefe") and nome_bate(aceitas[k]["cnefe"], onde[k][1]["nome"])]
         for k in ks:
